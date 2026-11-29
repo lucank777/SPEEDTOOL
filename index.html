@@ -68,7 +68,7 @@
     background:linear-gradient(180deg,var(--panel),var(--panel-2));
     border:1px solid var(--line);border-radius:14px;padding:20px;
     text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:8px;
-    transition:.2s ease;position:relative;overflow:hidden;
+    transition:.2s ease;
   }
   .card:hover{transform:translateY(-3px);border-color:#3d4a66;box-shadow:0 12px 30px rgba(0,0,0,.45)}
   .card h3{font-size:15px;font-weight:600;display:flex;align-items:center;gap:8px}
@@ -77,17 +77,67 @@
     font-size:11px;color:var(--accent-2);border:1px solid rgba(56,224,192,.35);
     background:rgba(56,224,192,.08);padding:2px 8px;border-radius:999px;width:fit-content;
   }
-  .card.empty{
-    border-style:dashed;background:rgba(20,23,31,.5);color:var(--muted);
-    align-items:center;justify-content:center;text-align:center;min-height:132px;
+
+  /* 內容卡 */
+  .item{position:relative}
+  .item-top{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+  .no{
+    width:26px;height:26px;border-radius:8px;flex:none;
+    display:grid;place-items:center;font-size:12px;font-weight:700;
+    color:var(--accent);background:rgba(78,161,255,.12);border:1px solid rgba(78,161,255,.3);
   }
-  .card.empty:hover{transform:none;box-shadow:none}
+  .item-top strong{font-size:14px;font-weight:600;color:var(--muted)}
+  .item-text{font-size:14px;color:var(--text);min-height:48px;word-break:break-word}
+  .item-actions{display:flex;gap:8px;align-items:center;margin-top:14px}
+  .btn{
+    font-family:inherit;font-size:13px;cursor:pointer;
+    border-radius:9px;padding:8px 14px;border:1px solid transparent;
+    transition:.18s ease;
+  }
+  .btn-primary{background:linear-gradient(135deg,var(--accent),#2f7fe0);color:#04101f;font-weight:600}
+  .btn-primary:hover{filter:brightness(1.1);box-shadow:0 6px 18px rgba(78,161,255,.3)}
+  .btn-primary[disabled]{background:#232a38;color:#5d6679;cursor:default;box-shadow:none}
+  .btn-ghost{background:transparent;color:var(--muted);border-color:var(--line)}
+  .btn-ghost:hover{color:var(--text);border-color:#3a4256}
+
+  /* 書籤區 */
+  .bookmark-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+  .bookmark-bar .sec-title{margin:0;flex:1;min-width:140px}
+  .bookmark-panel{
+    background:linear-gradient(180deg,rgba(20,23,31,.9),rgba(15,18,24,.9));
+    border:1px solid var(--line);border-radius:14px;padding:8px;
+  }
+  .bm-list{list-style:none;display:flex;flex-direction:column;gap:8px}
+  .bm-item{
+    display:flex;align-items:flex-start;gap:12px;padding:12px 14px;
+    background:var(--panel-2);border:1px solid var(--line);border-radius:10px;
+  }
+  .bm-idx{
+    font-size:11px;color:var(--accent-2);border:1px solid rgba(56,224,192,.3);
+    background:rgba(56,224,192,.08);border-radius:6px;padding:1px 7px;flex:none;margin-top:2px;
+  }
+  .bm-text{flex:1;font-size:13.5px;word-break:break-word}
+  .bm-del{
+    background:transparent;border:none;color:#6d7488;cursor:pointer;font-size:16px;
+    line-height:1;padding:2px 4px;border-radius:6px;transition:.15s;
+  }
+  .bm-del:hover{color:#ff7b7b;background:rgba(255,123,123,.1)}
+  .bm-empty{color:var(--muted);font-size:13px;text-align:center;padding:26px 12px}
 
   footer{margin-top:72px;padding-top:24px;border-top:1px solid var(--line);
     display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
     font-size:12px;color:var(--muted)}
   footer a{color:var(--muted);text-decoration:none}
   footer a:hover{color:var(--text)}
+
+  .toast{
+    position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+    background:#1d2431;border:1px solid #35405a;color:var(--text);
+    font-size:13px;padding:10px 18px;border-radius:999px;
+    opacity:0;pointer-events:none;transition:.25s ease;z-index:50;
+    box-shadow:0 10px 30px rgba(0,0,0,.5);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
 
   @media (max-width:520px){
     .wrap{padding:36px 18px 60px}
@@ -111,13 +161,24 @@
 
   <section class="hero">
     <h2>把散落各處的<br><em>腳本、工具、設定</em> 收進一個地方</h2>
-    <p>這裡是 SPEEDTOOL 的入口頁。每個工具都會有獨立的頁面或可直接取用的腳本，改一次、全站同步。</p>
+    <p>點右側「加入書籤」把需要的內容收進下方書籤區，重新整理也不會消失。</p>
   </section>
 
-  <section>
-    <div class="sec-title">Tools</div>
-    <div class="grid" id="tool-grid">
-      <div class="card empty">尚無工具<br>（新增工具後會出現在這裡）</div>
+  <!-- 內容區 -->
+  <section style="margin-bottom:56px">
+    <div class="sec-title">Content</div>
+    <div class="grid" id="content-grid"></div>
+  </section>
+
+  <!-- 書籤區 -->
+  <section id="bookmark-section">
+    <div class="bookmark-bar">
+      <div class="sec-title">Bookmarks <span id="bm-count" style="color:var(--accent-2)">(0)</span></div>
+      <button class="btn btn-ghost" id="clear-all" type="button">清空全部</button>
+    </div>
+    <div class="bookmark-panel">
+      <ul class="bm-list" id="bm-list"></ul>
+      <div class="bm-empty" id="bm-empty">書籤是空的，點上面的「加入書籤」開始收集。</div>
     </div>
   </section>
 
@@ -148,6 +209,146 @@
   </footer>
 
 </div>
-<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* ============ 內容定義：改這裡就能換文字 ============ */
+const ITEMS = [
+  { id: 1, title: "內容1", text: "內容1" },
+  { id: 2, title: "內容2", text: "內容2" },
+  { id: 3, title: "內容3", text: "內容3" },
+  { id: 4, title: "內容4", text: "內容4" },
+  { id: 5, title: "內容5", text: "內容5" }
+];
+/* ================================================== */
+
+const STORE_KEY = "speedtool_bookmarks_v1";
+const grid = document.getElementById("content-grid");
+const bmList = document.getElementById("bm-list");
+const bmEmpty = document.getElementById("bm-empty");
+const bmCount = document.getElementById("bm-count");
+const toastEl = document.getElementById("toast");
+
+let bookmarks = load();
+
+function load() {
+  try {
+    const raw = localStorage.getItem(STORE_KEY);
+    const arr = raw ? JSON.parse(raw) : [];
+    return Array.isArray(arr) ? arr : [];
+  } catch (e) {
+    return [];
+  }
+}
+
+function save() {
+  try { localStorage.setItem(STORE_KEY, JSON.stringify(bookmarks)); } catch (e) {}
+}
+
+function isSaved(id) {
+  return bookmarks.some(b => b.id === id);
+}
+
+let toastTimer;
+function toast(msg) {
+  toastEl.textContent = msg;
+  toastEl.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toastEl.classList.remove("show"), 1600);
+}
+
+function renderItems() {
+  grid.innerHTML = "";
+  ITEMS.forEach(item => {
+    const card = document.createElement("div");
+    card.className = "card item";
+
+    const top = document.createElement("div");
+    top.className = "item-top";
+    top.innerHTML = '<span class="no">' + item.id + '</span><strong></strong>';
+    top.querySelector("strong").textContent = item.title;
+
+    const body = document.createElement("div");
+    body.className = "item-text";
+    body.textContent = item.text;
+
+    const actions = document.createElement("div");
+    actions.className = "item-actions";
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "btn btn-primary";
+    btn.textContent = isSaved(item.id) ? "已加入 ✓" : "加入書籤";
+    btn.disabled = isSaved(item.id);
+    btn.addEventListener("click", () => addBookmark(item));
+
+    actions.appendChild(btn);
+    card.append(top, body, actions);
+    grid.appendChild(card);
+  });
+}
+
+function addBookmark(item) {
+  if (isSaved(item.id)) {
+    toast("「" + item.title + "」已在書籤中");
+    return;
+  }
+  bookmarks.push({ id: item.id, title: item.title, text: item.text, at: Date.now() });
+  save();
+  renderItems();
+  renderBookmarks();
+  toast("已加入書籤：" + item.title);
+}
+
+function removeBookmark(id) {
+  bookmarks = bookmarks.filter(b => b.id !== id);
+  save();
+  renderItems();
+  renderBookmarks();
+  toast("已移除書籤");
+}
+
+function renderBookmarks() {
+  bmList.innerHTML = "";
+  bmCount.textContent = "(" + bookmarks.length + ")";
+  bmEmpty.style.display = bookmarks.length ? "none" : "block";
+
+  bookmarks.forEach(b => {
+    const li = document.createElement("li");
+    li.className = "bm-item";
+
+    const idx = document.createElement("span");
+    idx.className = "bm-idx";
+    idx.textContent = "[" + b.id + "]";
+
+    const txt = document.createElement("span");
+    txt.className = "bm-text";
+    txt.textContent = b.text;
+
+    const del = document.createElement("button");
+    del.type = "button";
+    del.className = "bm-del";
+    del.title = "移除";
+    del.textContent = "×";
+    del.addEventListener("click", () => removeBookmark(b.id));
+
+    li.append(idx, txt, del);
+    bmList.appendChild(li);
+  });
+}
+
+document.getElementById("clear-all").addEventListener("click", () => {
+  if (!bookmarks.length) { toast("書籤本來就是空的"); return; }
+  bookmarks = [];
+  save();
+  renderItems();
+  renderBookmarks();
+  toast("已清空書籤");
+});
+
+document.getElementById("y").textContent = new Date().getFullYear();
+renderItems();
+renderBookmarks();
+</script>
 </body>
 </html>
