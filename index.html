@@ -77,26 +77,23 @@
   .frame-title::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
   .frame-title b{color:var(--gold);font-weight:600;letter-spacing:.12em}
 
-  /* ── 五格橫向 ── */
+  /* ── 內容列（一排一格，橫向排列） ── */
   .items{
-    display:grid;
-    grid-template-columns:repeat(5,minmax(0,1fr));
-    gap:14px;
+    display:flex;flex-direction:column;gap:12px;
   }
   .item{
     background:rgba(22,13,10,.72);
     border:1px solid var(--line);
     border-radius:13px;
-    padding:16px 15px;
-    display:flex;flex-direction:column;gap:10px;
-    transition:border-color .2s ease, transform .2s ease, box-shadow .2s ease;
+    padding:15px 18px;
+    display:flex;align-items:center;gap:18px;
+    transition:border-color .2s ease, box-shadow .2s ease;
   }
   .item:hover{
     border-color:var(--line-strong);
-    transform:translateY(-2px);
-    box-shadow:0 14px 28px rgba(0,0,0,.45);
+    box-shadow:0 10px 26px rgba(0,0,0,.4);
   }
-  .item-top{display:flex;align-items:center;gap:9px}
+  .item-top{display:flex;align-items:center;gap:9px;flex:none;min-width:118px}
   .no{
     font-size:12px;font-weight:700;color:var(--gold-bright);
     border:1px solid rgba(230,180,92,.45);
@@ -105,9 +102,9 @@
   }
   .item-top strong{font-size:13px;font-weight:600;color:var(--muted);letter-spacing:.04em}
   .item-text{
-    font-size:13.5px;color:var(--text);flex:1;min-height:52px;word-break:break-word;
+    font-size:13.5px;color:var(--text);flex:1;word-break:break-word;
   }
-  .item .btn{margin-top:2px}
+  .item .btn{flex:none;min-width:104px}
 
   /* ── 按鈕 ── */
   .btn{
@@ -178,16 +175,11 @@
   }
   .toast.show{opacity:1;transform:translate(-50%,0)}
 
-  @media (max-width:1040px){
-    .items{grid-template-columns:repeat(3,minmax(0,1fr))}
-  }
   @media (max-width:700px){
     .wrap{padding:34px 16px 56px}
-    .items{grid-template-columns:repeat(2,minmax(0,1fr))}
-    .item-text{min-height:0}
-  }
-  @media (max-width:430px){
-    .items{grid-template-columns:1fr}
+    .item{flex-direction:column;align-items:stretch;gap:10px}
+    .item-top{min-width:0}
+    .item .btn{width:100%}
   }
 </style>
 </head>
