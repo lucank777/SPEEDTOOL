@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SPEEDTOOL · 工具庫</title>
+<meta name="description" content="SPEEDTOOL 工具與腳本集中庫">
+<style>
+  :root{
+    --bg:#0b0d12;
+    --panel:#14171f;
+    --panel-2:#1a1e28;
+    --line:#262b38;
+    --text:#e8ebf2;
+    --muted:#8b93a7;
+    --accent:#4ea1ff;
+    --accent-2:#38e0c0;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:
+      radial-gradient(900px 500px at 15% -10%, rgba(78,161,255,.18), transparent 60%),
+      radial-gradient(700px 400px at 90% 0%, rgba(56,224,192,.12), transparent 60%),
+      var(--bg);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+    min-height:100vh;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:56px 24px 80px}
+
+  header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:56px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .logo{
+    width:40px;height:40px;border-radius:11px;
+    background:linear-gradient(135deg,var(--accent),var(--accent-2));
+    display:grid;place-items:center;font-weight:800;color:#06121f;font-size:18px;
+    box-shadow:0 6px 20px rgba(78,161,255,.35);
+  }
+  .brand h1{font-size:19px;letter-spacing:.5px;font-weight:700}
+  .brand span{display:block;font-size:12px;color:var(--muted);font-weight:400;letter-spacing:0}
+  .gh{
+    font-size:13px;color:var(--muted);text-decoration:none;
+    border:1px solid var(--line);padding:8px 14px;border-radius:999px;
+    transition:.2s;
+  }
+  .gh:hover{color:var(--text);border-color:#3a4256;background:var(--panel)}
+
+  .hero{margin-bottom:44px}
+  .hero h2{font-size:clamp(28px,5vw,42px);line-height:1.25;letter-spacing:-.5px;margin-bottom:14px}
+  .hero h2 em{
+    font-style:normal;
+    background:linear-gradient(100deg,var(--accent),var(--accent-2));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero p{color:var(--muted);max-width:620px;font-size:15px}
+
+  .sec-title{
+    display:flex;align-items:center;gap:10px;
+    font-size:13px;letter-spacing:1.5px;text-transform:uppercase;
+    color:var(--muted);margin:0 0 18px;
+  }
+  .sec-title::after{content:"";flex:1;height:1px;background:var(--line)}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+  .card{
+    background:linear-gradient(180deg,var(--panel),var(--panel-2));
+    border:1px solid var(--line);border-radius:14px;padding:20px;
+    text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:8px;
+    transition:.2s ease;position:relative;overflow:hidden;
+  }
+  .card:hover{transform:translateY(-3px);border-color:#3d4a66;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+  .card h3{font-size:15px;font-weight:600;display:flex;align-items:center;gap:8px}
+  .card p{font-size:13px;color:var(--muted)}
+  .tag{
+    font-size:11px;color:var(--accent-2);border:1px solid rgba(56,224,192,.35);
+    background:rgba(56,224,192,.08);padding:2px 8px;border-radius:999px;width:fit-content;
+  }
+  .card.empty{
+    border-style:dashed;background:rgba(20,23,31,.5);color:var(--muted);
+    align-items:center;justify-content:center;text-align:center;min-height:132px;
+  }
+  .card.empty:hover{transform:none;box-shadow:none}
+
+  footer{margin-top:72px;padding-top:24px;border-top:1px solid var(--line);
+    display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+    font-size:12px;color:var(--muted)}
+  footer a{color:var(--muted);text-decoration:none}
+  footer a:hover{color:var(--text)}
+
+  @media (max-width:520px){
+    .wrap{padding:36px 18px 60px}
+    header{margin-bottom:36px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="brand">
+      <div class="logo">S</div>
+      <div>
+        <h1>SPEEDTOOL</h1>
+        <span>工具與腳本集中庫</span>
+      </div>
+    </div>
+    <a class="gh" href="https://github.com/lucank777/SPEEDTOOL" target="_blank" rel="noopener">GitHub ↗</a>
+  </header>
+
+  <section class="hero">
+    <h2>把散落各處的<br><em>腳本、工具、設定</em> 收進一個地方</h2>
+    <p>這裡是 SPEEDTOOL 的入口頁。每個工具都會有獨立的頁面或可直接取用的腳本，改一次、全站同步。</p>
+  </section>
+
+  <section>
+    <div class="sec-title">Tools</div>
+    <div class="grid" id="tool-grid">
+      <div class="card empty">尚無工具<br>（新增工具後會出現在這裡）</div>
+    </div>
+  </section>
+
+  <section style="margin-top:56px">
+    <div class="sec-title">Structure</div>
+    <div class="grid">
+      <div class="card">
+        <h3>scripts/</h3>
+        <p>可直接執行的腳本：Console 注入、書籤小工具、shell 腳本。</p>
+        <span class="tag">ready</span>
+      </div>
+      <div class="card">
+        <h3>src/</h3>
+        <p>主要原始碼與共用模組。</p>
+        <span class="tag">ready</span>
+      </div>
+      <div class="card">
+        <h3>docs/</h3>
+        <p>使用說明、逆向筆記、參數對照表。</p>
+        <span class="tag">ready</span>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© <span id="y"></span> SPEEDTOOL</span>
+    <span><a href="https://github.com/lucank777/SPEEDTOOL">github.com/lucank777/SPEEDTOOL</a></span>
+  </footer>
+
+</div>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
