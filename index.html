@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-TW">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>工具-書籤 · SPEEDTOOL</title>
-<meta name="description" content="SPEEDTOOL 工具與腳本集中庫">
+<meta name="description" content="SPEEDTOOL 工具書籤：拖到書籤列即可使用">
 <style>
   :root{
     --bg:#080605;
@@ -19,21 +19,21 @@
     --muted:#a89a86;
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  html,body{height:100%}
   body{
     background:
       radial-gradient(900px 480px at 50% -8%, rgba(214,166,92,.14), transparent 62%),
-      radial-gradient(600px 400px at 50% 30%, rgba(160,60,30,.10), transparent 70%),
+      radial-gradient(600px 400px at 50% 32%, rgba(160,60,30,.10), transparent 70%),
       var(--bg);
     color:var(--text);
     font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
     line-height:1.7;
     -webkit-font-smoothing:antialiased;
-    min-height:100%;
+    min-height:100vh;
+    padding-bottom:64px;
   }
-  .wrap{max-width:1240px;margin:0 auto;padding:48px 22px 72px}
+  .wrap{max-width:1080px;margin:0 auto;padding:48px 22px 0}
 
-  /* ── 標題區 ── */
+  /* 標題 */
   .head{text-align:center;margin-bottom:34px}
   .emblem{
     width:72px;height:72px;margin:0 auto 20px;border-radius:50%;
@@ -44,119 +44,98 @@
     font-size:26px;font-weight:700;color:var(--gold-bright);
     font-family:"Noto Serif TC",Georgia,serif;
   }
-  .emblem::after{
-    content:"";position:absolute;inset:6px;border-radius:50%;
-    border:1px solid rgba(230,180,92,.22);
-  }
+  .emblem::after{content:"";position:absolute;inset:6px;border-radius:50%;border:1px solid rgba(230,180,92,.22)}
   h1{
     font-family:"Noto Serif TC",Georgia,"Songti TC",serif;
-    font-size:clamp(26px,4.4vw,42px);
-    font-weight:800;letter-spacing:.04em;
+    font-size:clamp(26px,4.4vw,42px);font-weight:800;letter-spacing:.04em;
     background:linear-gradient(180deg,#fbe6b4 0%,#e6b45c 45%,#bb8130 100%);
     -webkit-background-clip:text;background-clip:text;color:transparent;
-    text-shadow:0 0 26px rgba(230,180,92,.16);
-    margin-bottom:10px;
+    text-shadow:0 0 26px rgba(230,180,92,.16);margin-bottom:10px;
   }
   .sub{color:var(--muted);font-size:13px;letter-spacing:.08em}
 
-  /* ── 外框（模板） ── */
+  /* 外框 */
   .frame{
-    background:linear-gradient(180deg, var(--panel), var(--panel-2));
-    border:1px solid var(--line);
-    border-radius:16px;
-    padding:22px;
+    background:linear-gradient(180deg,var(--panel),var(--panel-2));
+    border:1px solid var(--line);border-radius:16px;padding:22px;
     box-shadow:inset 0 1px 0 rgba(255,220,160,.05), 0 18px 46px rgba(0,0,0,.5);
   }
-  .frame + .frame{margin-top:26px}
-
+  .frame + .frame{margin-top:24px}
   .frame-title{
-    display:flex;align-items:center;gap:10px;
-    font-size:13px;letter-spacing:.18em;text-transform:uppercase;
-    color:var(--gold-dim);margin-bottom:18px;
+    display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+    font-size:13px;letter-spacing:.18em;color:var(--gold-dim);margin-bottom:16px;
   }
   .frame-title::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
   .frame-title b{color:var(--gold);font-weight:600;letter-spacing:.12em}
 
-  /* ── 內容列（一排一格，橫向排列） ── */
-  .items{
-    display:flex;flex-direction:column;gap:12px;
+  .note{
+    font-size:13px;color:var(--muted);line-height:1.9;
   }
+  .note b{color:var(--gold-bright);font-weight:600}
+  kbd{
+    display:inline-block;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11.5px;
+    border:1px solid rgba(214,166,92,.4);border-bottom-width:2px;border-radius:5px;
+    padding:0 6px;color:var(--gold-bright);background:rgba(230,180,92,.08);
+  }
+
+  /* 內容列 */
+  .items{display:flex;flex-direction:column;gap:12px}
   .item{
+    display:flex;align-items:center;gap:16px;flex-wrap:wrap;
     background:rgba(22,13,10,.72);
-    border:1px solid var(--line);
-    border-radius:13px;
-    padding:15px 18px;
-    display:flex;align-items:center;gap:18px;
-    transition:border-color .2s ease, box-shadow .2s ease;
+    border:1px solid var(--line);border-radius:13px;
+    padding:14px 16px;transition:border-color .2s, box-shadow .2s;
   }
-  .item:hover{
-    border-color:var(--line-strong);
-    box-shadow:0 10px 26px rgba(0,0,0,.4);
-  }
-  .item-top{display:flex;align-items:center;gap:9px;flex:none;min-width:118px}
+  .item:hover{border-color:var(--line-strong);box-shadow:0 10px 26px rgba(0,0,0,.4)}
+  .item-top{display:flex;align-items:center;gap:9px;flex:none;min-width:120px}
   .no{
     font-size:12px;font-weight:700;color:var(--gold-bright);
-    border:1px solid rgba(230,180,92,.45);
-    background:rgba(230,180,92,.10);
+    border:1px solid rgba(230,180,92,.45);background:rgba(230,180,92,.10);
     border-radius:7px;padding:1px 7px;flex:none;
   }
-  .item-top strong{font-size:13px;font-weight:600;color:var(--muted);letter-spacing:.04em}
-  .item-text{
-    font-size:13.5px;color:var(--text);flex:1;word-break:break-word;
-  }
-  .item .btn{flex:none;min-width:104px}
+  .item-top strong{font-size:13px;font-weight:600;color:var(--muted)}
+  .item-text{font-size:13.5px;color:var(--text);flex:1;min-width:140px;word-break:break-word}
+  .item-actions{display:flex;align-items:center;gap:8px;flex:none}
 
-  /* ── 按鈕 ── */
-  .btn{
-    font-family:inherit;font-size:13px;cursor:pointer;
-    padding:9px 14px;border-radius:10px;
-    background:linear-gradient(180deg, rgba(230,180,92,.16), rgba(230,180,92,.06));
-    border:1px solid rgba(230,180,92,.45);
-    color:var(--gold-bright);
-    letter-spacing:.06em;
+  /* 可拖曳書籤鈕 */
+  .drag{
+    display:inline-flex;align-items:center;gap:7px;
+    padding:9px 16px;border-radius:10px;text-decoration:none;
+    font-size:13px;font-weight:700;letter-spacing:.04em;color:#20120a;
+    background:linear-gradient(180deg,#f7dda6,#d8a755);
+    border:1px solid #f0c374;
+    cursor:grab;user-select:none;white-space:nowrap;
+    box-shadow:0 6px 16px rgba(230,180,92,.22);
     transition:.18s ease;
   }
-  .btn:hover{
-    background:linear-gradient(180deg,#f0c374,#c99341);
-    color:#20120a;border-color:#f0c374;
-    box-shadow:0 8px 20px rgba(230,180,92,.28);
-  }
-  .btn[disabled]{
-    background:rgba(255,255,255,.03);border-color:rgba(255,255,255,.08);
-    color:#71665a;cursor:default;box-shadow:none;
-  }
-  .btn-sm{font-size:12px;padding:6px 12px}
+  .drag:hover{filter:brightness(1.06)}
+  .drag:active{cursor:grabbing;transform:scale(.985)}
+  .drag .grip{font-size:14px;opacity:.7}
 
-  /* ── 書籤清單 ── */
-  .bm-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}
-  .bm-head .frame-title{margin:0;flex:1;min-width:120px}
-  .bm-inner{
-    background:rgba(20,12,9,.6);
-    border:1px solid rgba(214,166,92,.22);
-    border-radius:12px;padding:8px;
+  .btn{
+    font-family:inherit;font-size:12.5px;cursor:pointer;
+    padding:8px 12px;border-radius:9px;white-space:nowrap;
+    background:rgba(230,180,92,.08);
+    border:1px solid rgba(230,180,92,.38);
+    color:var(--gold-bright);letter-spacing:.04em;
+    transition:.18s ease;
   }
-  .bm-list{list-style:none;display:flex;flex-direction:column;gap:8px}
-  .bm-item{
-    display:flex;align-items:flex-start;gap:12px;
-    padding:11px 14px;border-radius:9px;
-    background:rgba(46,27,21,.6);
-    border:1px solid rgba(214,166,92,.2);
+  .btn:hover{background:rgba(230,180,92,.18)}
+
+  .btn-lg{
+    display:flex;align-items:center;justify-content:center;gap:8px;
+    width:100%;height:48px;margin-top:6px;font-size:14px;font-weight:700;
+    background:linear-gradient(180deg, rgba(230,180,92,.18), rgba(230,180,92,.06));
+    border:1px solid rgba(230,180,92,.5);border-radius:12px;color:var(--gold-bright);
+    cursor:pointer;font-family:inherit;letter-spacing:.06em;transition:.2s;
   }
-  .bm-idx{
-    font-size:11px;color:var(--gold-bright);flex:none;margin-top:2px;
-    border:1px solid rgba(230,180,92,.35);background:rgba(230,180,92,.08);
-    border-radius:5px;padding:0 6px;
-  }
-  .bm-text{flex:1;font-size:13.5px;word-break:break-word}
-  .bm-del{
-    background:none;border:none;color:#8a7a68;font-size:16px;line-height:1;
-    cursor:pointer;padding:2px 5px;border-radius:6px;transition:.15s;
-  }
-  .bm-del:hover{color:#ff9b7b;background:rgba(255,155,123,.1)}
-  .bm-empty{text-align:center;color:var(--muted);font-size:13px;padding:26px 12px}
+  .btn-lg:hover{background:linear-gradient(180deg,#f0c374,#c99341);color:#20120a;border-color:#f0c374}
+
+  ol{margin:12px 0 0;padding-left:20px;font-size:13px;color:var(--muted);line-height:1.95}
+  ol b{color:var(--gold-bright)}
 
   footer{
-    margin-top:46px;padding-top:20px;
+    max-width:1080px;margin:44px auto 0;padding:20px 22px 0;
     border-top:1px solid rgba(214,166,92,.16);
     display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
     font-size:12px;color:#7d7164;letter-spacing:.05em;
@@ -166,20 +145,19 @@
 
   .toast{
     position:fixed;left:50%;bottom:30px;transform:translate(-50%,18px);
-    background:rgba(38,22,17,.96);
-    border:1px solid rgba(230,180,92,.45);
-    color:var(--gold-bright);font-size:13px;
-    padding:9px 18px;border-radius:999px;
-    opacity:0;pointer-events:none;transition:.25s ease;z-index:50;
-    box-shadow:0 14px 34px rgba(0,0,0,.6);
+    background:rgba(38,22,17,.97);border:1px solid rgba(230,180,92,.45);
+    color:var(--gold-bright);font-size:13px;padding:10px 20px;border-radius:999px;
+    opacity:0;pointer-events:none;transition:.25s ease;z-index:99;
+    box-shadow:0 14px 34px rgba(0,0,0,.6);max-width:88vw;text-align:center;
   }
   .toast.show{opacity:1;transform:translate(-50%,0)}
 
-  @media (max-width:700px){
-    .wrap{padding:34px 16px 56px}
+  @media (max-width:720px){
+    .wrap{padding:34px 16px 0}
     .item{flex-direction:column;align-items:stretch;gap:10px}
     .item-top{min-width:0}
-    .item .btn{width:100%}
+    .item-actions{justify-content:space-between}
+    .drag{flex:1;justify-content:center}
   }
 </style>
 </head>
@@ -189,149 +167,170 @@
   <div class="head">
     <div class="emblem">工</div>
     <h1>工具-書籤</h1>
-    <div class="sub">SPEEDTOOL · 收納、備份、一鍵取用</div>
+    <div class="sub">拖一次，永久留在書籤列</div>
   </div>
 
-  <!-- 內容框 -->
+  <!-- 說明 -->
   <section class="frame">
-    <div class="frame-title"><b>內容</b> 點按鈕收進書籤</div>
+    <div class="frame-title"><b>說明</b> 為什麼是「拖曳」而不是點擊</div>
+    <div class="note">
+      瀏覽器<b>禁止網頁直接寫入書籤</b>（沒有任何 API 能做到），所以正確做法是把下面金色按鈕<b>拖到書籤列</b>：
+      拖曳＝一次動作就建好書籤，之後在目標網站點一下書籤即可執行。<br>
+      找不到書籤列？按 <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>（Mac：<kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>）先顯示。
+      手機無法拖曳，請用右側「複製」，再把內容貼到書籤網址欄。
+    </div>
+  </section>
+
+  <!-- 內容列 -->
+  <section class="frame">
+    <div class="frame-title"><b>內容</b> 拖曳金色按鈕到書籤列</div>
     <div class="items" id="content-grid"></div>
   </section>
 
-  <!-- 書籤框 -->
+  <!-- 批次匯入 -->
   <section class="frame">
-    <div class="bm-head">
-      <div class="frame-title"><b>書籤</b> <span id="bm-count" style="color:#8f7a5e">0</span></div>
-      <button class="btn btn-sm" id="clear-all" type="button">清空全部</button>
-    </div>
-    <div class="bm-inner">
-      <ul class="bm-list" id="bm-list"></ul>
-      <div class="bm-empty" id="bm-empty">尚無書籤，點上方「加入書籤」開始收集。</div>
-    </div>
+    <div class="frame-title"><b>批次</b> 一次把 5 筆全部加進書籤列</div>
+    <div class="note">下載書籤檔後，用 Chrome／Edge 的「書籤管理員 → 匯入書籤」選這個檔案，5 筆會整齊放進「書籤列」資料夾。</div>
+    <button class="btn-lg" id="export-btn" type="button">⬇ 下載書籤檔（bookmarks.html）</button>
+    <ol>
+      <li>按上面按鈕下載 <b>bookmarks.html</b></li>
+      <li>Chrome 開 <b>chrome://bookmarks</b> → 右上 ⋮ → <b>匯入書籤</b></li>
+      <li>選剛下載的檔案，完成後書籤列就會出現這 5 筆</li>
+    </ol>
   </section>
 
-  <footer>
-    <span>© <span id="y"></span> SPEEDTOOL</span>
-    <span><a href="https://github.com/lucank777/SPEEDTOOL">github.com/lucank777/SPEEDTOOL</a></span>
-  </footer>
 </div>
+
+<footer>
+  <span>© <span id="y"></span> SPEEDTOOL</span>
+  <span><a href="https://github.com/lucank777/SPEEDTOOL">github.com/lucank777/SPEEDTOOL</a></span>
+</footer>
 
 <div class="toast" id="toast"></div>
 
 <script>
-/* ===== 內容定義：改這裡就能換文字 ===== */
+/* ===== 內容定義：改這裡 =====
+   url 可以是：
+     1) 一般網址      → "https://example.com"
+     2) 書籤小程式碼  → "javascript:(function(){...})()"
+   title / text 為顯示文字
+============================ */
 const ITEMS = [
-  { id: 1, title: "項目 1", text: "內容1" },
-  { id: 2, title: "項目 2", text: "內容2" },
-  { id: 3, title: "項目 3", text: "內容3" },
-  { id: 4, title: "項目 4", text: "內容4" },
-  { id: 5, title: "項目 5", text: "內容5" }
+  { id: 1, title: "項目 1", text: "內容1", url: "https://lucank777.github.io/SPEEDTOOL/#1" },
+  { id: 2, title: "項目 2", text: "內容2", url: "https://lucank777.github.io/SPEEDTOOL/#2" },
+  { id: 3, title: "項目 3", text: "內容3", url: "https://lucank777.github.io/SPEEDTOOL/#3" },
+  { id: 4, title: "項目 4", text: "內容4", url: "https://lucank777.github.io/SPEEDTOOL/#4" },
+  { id: 5, title: "項目 5", text: "內容5", url: "https://lucank777.github.io/SPEEDTOOL/#5" }
 ];
-/* ==================================== */
 
-const STORE_KEY = "speedtool_bookmarks_v1";
 const grid = document.getElementById("content-grid");
-const bmList = document.getElementById("bm-list");
-const bmEmpty = document.getElementById("bm-empty");
-const bmCount = document.getElementById("bm-count");
 const toastEl = document.getElementById("toast");
-
-let bookmarks = load();
-
-function load(){
-  try{ const a = JSON.parse(localStorage.getItem(STORE_KEY) || "[]"); return Array.isArray(a) ? a : []; }
-  catch(e){ return []; }
-}
-function save(){ try{ localStorage.setItem(STORE_KEY, JSON.stringify(bookmarks)); }catch(e){} }
-function isSaved(id){ return bookmarks.some(b => b.id === id); }
-
 let tt;
 function toast(msg){
   toastEl.textContent = msg;
   toastEl.classList.add("show");
   clearTimeout(tt);
-  tt = setTimeout(() => toastEl.classList.remove("show"), 1700);
+  tt = setTimeout(() => toastEl.classList.remove("show"), 2200);
 }
 
 function renderItems(){
   grid.innerHTML = "";
   ITEMS.forEach(item => {
-    const card = document.createElement("div");
-    card.className = "item";
+    const row = document.createElement("div");
+    row.className = "item";
 
     const top = document.createElement("div");
     top.className = "item-top";
-    top.innerHTML = '<span class="no">[1]</span><strong></strong>';
-    top.querySelector(".no").textContent = "[" + item.id + "]";
-    top.querySelector("strong").textContent = item.title;
+    const no = document.createElement("span");
+    no.className = "no";
+    no.textContent = "[" + item.id + "]";
+    const ttl = document.createElement("strong");
+    ttl.textContent = item.title;
+    top.append(no, ttl);
 
     const body = document.createElement("div");
     body.className = "item-text";
     body.textContent = item.text;
 
-    const btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = "btn";
-    btn.textContent = isSaved(item.id) ? "已加入 ✓" : "加入書籤";
-    btn.disabled = isSaved(item.id);
-    btn.addEventListener("click", () => addBookmark(item));
+    const actions = document.createElement("div");
+    actions.className = "item-actions";
 
-    card.append(top, body, btn);
-    grid.appendChild(card);
+    /* 可拖曳的書籤來源 */
+    const drag = document.createElement("a");
+    drag.className = "drag";
+    drag.href = item.url;
+    drag.draggable = true;
+    drag.title = "按住拖到書籤列";
+    drag.innerHTML = '<span class="grip">⠿</span>拖到書籤列';
+    drag.addEventListener("dragstart", e => {
+      e.dataTransfer.setData("text/uri-list", item.url);
+      e.dataTransfer.setData("text/plain", item.url);
+      e.dataTransfer.effectAllowed = "copyLink";
+    });
+    drag.addEventListener("click", e => {
+      e.preventDefault();
+      toast("請「拖曳」到書籤列；點擊無法建立書籤");
+    });
+
+    /* 複製（手機用） */
+    const copy = document.createElement("button");
+    copy.type = "button";
+    copy.className = "btn";
+    copy.textContent = "複製";
+    copy.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(item.url);
+        toast("已複製「" + item.title + "」，貼到書籤網址欄即可");
+      } catch (err) {
+        const ta = document.createElement("textarea");
+        ta.value = item.url;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); toast("已複製，貼到書籤網址欄即可"); }
+        catch (e2) { toast("複製失敗，請手動選取"); }
+        ta.remove();
+      }
+    });
+
+    actions.append(drag, copy);
+    row.append(top, body, actions);
+    grid.appendChild(row);
   });
 }
 
-function addBookmark(item){
-  if(isSaved(item.id)){ toast("「" + item.title + "」已在書籤中"); return; }
-  bookmarks.push({ id:item.id, title:item.title, text:item.text, at:Date.now() });
-  save(); renderItems(); renderBookmarks();
-  toast("已加入書籤：" + item.title);
-}
-
-function removeBookmark(id){
-  bookmarks = bookmarks.filter(b => b.id !== id);
-  save(); renderItems(); renderBookmarks();
-  toast("已移除書籤");
-}
-
-function renderBookmarks(){
-  bmList.innerHTML = "";
-  bmCount.textContent = bookmarks.length;
-  bmEmpty.style.display = bookmarks.length ? "none" : "block";
-
-  bookmarks.forEach(b => {
-    const li = document.createElement("li");
-    li.className = "bm-item";
-
-    const idx = document.createElement("span");
-    idx.className = "bm-idx";
-    idx.textContent = "[" + b.id + "]";
-
-    const txt = document.createElement("span");
-    txt.className = "bm-text";
-    txt.textContent = b.text;
-
-    const del = document.createElement("button");
-    del.type = "button";
-    del.className = "bm-del";
-    del.title = "移除";
-    del.textContent = "×";
-    del.addEventListener("click", () => removeBookmark(b.id));
-
-    li.append(idx, txt, del);
-    bmList.appendChild(li);
+/* 匯出 Netscape 書籤檔，全部放入「書籤列」 */
+function exportBookmarks(){
+  const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  const now = Math.floor(Date.now()/1000);
+  let lines = [
+    '<!DOCTYPE NETSCAPE-Bookmark-file-1>',
+    '<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=UTF-8">',
+    '<TITLE>Bookmarks</TITLE>',
+    '<H1>Bookmarks</H1>',
+    '<DL><p>',
+    '    <DT><H3 ADD_DATE="' + now + '" LAST_MODIFIED="' + now + '" PERSONAL_TOOLBAR_FOLDER="true">書籤列</H3>',
+    '    <DL><p>'
+  ];
+  ITEMS.forEach(it => {
+    lines.push('        <DT><A HREF="' + esc(it.url) + '" ADD_DATE="' + now + '">' + esc(it.title) + '</A>');
+    lines.push('        <DD>' + esc(it.text));
   });
+  lines.push('    </DL><p>', '</DL><p>');
+
+  const blob = new Blob([lines.join("\n")], {type:"text/html;charset=utf-8"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "bookmarks.html";
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  toast("已下載，去書籤管理員匯入即可");
 }
 
-document.getElementById("clear-all").addEventListener("click", () => {
-  if(!bookmarks.length){ toast("書籤本來就是空的"); return; }
-  bookmarks = []; save(); renderItems(); renderBookmarks();
-  toast("已清空書籤");
-});
-
+document.getElementById("export-btn").addEventListener("click", exportBookmarks);
 document.getElementById("y").textContent = new Date().getFullYear();
 renderItems();
-renderBookmarks();
 </script>
 </body>
 </html>
