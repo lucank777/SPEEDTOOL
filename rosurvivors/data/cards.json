@@ -1,0 +1,3131 @@
+[
+ {
+  "id": 4001,
+  "monster": "poring",
+  "compound": "armor",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "ca",
+    "__args": [
+     0.03
+    ]
+   },
+   {
+    "__fn": "Me",
+    "__args": [
+     0.02
+    ]
+   }
+  ],
+  "name": "Poring Card",
+  "description": [
+   "LUK +2",
+   "Perfect Dodge +1",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Armor",
+   "Weight: 1"
+  ],
+  "image": "cards/4001.png"
+ },
+ {
+  "id": 4006,
+  "monster": "lunatic",
+  "compound": "garment",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "Me",
+    "__args": [
+     0.03
+    ]
+   },
+   {
+    "__fn": "ca",
+    "__args": [
+     0.02
+    ]
+   }
+  ],
+  "name": "Lunatic Card",
+  "description": [
+   "LUK +1",
+   "Critical +1",
+   "Perfect Dodge +1",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4006.png"
+ },
+ {
+  "id": 4002,
+  "monster": "fabre",
+  "compound": "armor",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "He",
+    "__args": [
+     30
+    ]
+   }
+  ],
+  "name": "Fabre Card",
+  "description": [
+   "VIT +1",
+   "MaxHP +100",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4002.png"
+ },
+ {
+  "id": 4004,
+  "monster": "drops",
+  "compound": "accessory",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "Mo",
+    "__args": [
+     0.06
+    ]
+   },
+   {
+    "__fn": "X",
+    "__args": [
+     0.03
+    ]
+   }
+  ],
+  "name": "Drops Card",
+  "description": [
+   "DEX +1",
+   "HIT +3",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4004.png"
+ },
+ {
+  "id": 4009,
+  "monster": "chonchon",
+  "compound": "garment",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "va",
+    "__args": [
+     0.05
+    ]
+   }
+  ],
+  "name": "Chonchon Card",
+  "description": [
+   "AGI +1",
+   "FLEE +2",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Shoes",
+   "Weight: 1"
+  ],
+  "image": "cards/4009.png"
+ },
+ {
+  "id": 4021,
+  "monster": "rocker",
+  "compound": "accessory",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "X",
+    "__args": [
+     0.04
+    ]
+   }
+  ],
+  "name": "Rocker Card",
+  "description": [
+   "DEX +1",
+   "ATK +5",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Armor",
+   "Weight: 1"
+  ],
+  "image": "cards/4021.png"
+ },
+ {
+  "id": 4010,
+  "monster": "willow",
+  "compound": "headgear",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "Ze",
+    "__args": [
+     0.05
+    ]
+   }
+  ],
+  "name": "Willow Card",
+  "description": [
+   "MaxSP +80",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Headgear",
+   "Weight: 1"
+  ],
+  "image": "cards/4010.png"
+ },
+ {
+  "id": 4015,
+  "monster": "condor",
+  "compound": "accessory",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "ca",
+    "__args": [
+     0.05
+    ]
+   }
+  ],
+  "name": "Condor Card",
+  "description": [
+   "FLEE +10",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Garment",
+   "Weight: 1"
+  ],
+  "image": "cards/4015.png"
+ },
+ {
+  "id": 4022,
+  "monster": "spore",
+  "compound": "armor",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "ra",
+    "__args": [
+     2
+    ]
+   }
+  ],
+  "name": "Spore Card",
+  "description": [
+   "VIT +2",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Accessory",
+   "Weight: 1"
+  ],
+  "image": "cards/4022.png"
+ },
+ {
+  "id": 4033,
+  "monster": "poporing",
+  "compound": "headgear",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "it",
+    "__args": [
+     0.5
+    ]
+   }
+  ],
+  "name": "PoPoring Card",
+  "description": [
+   "Enables the use of Level 1 Detoxify.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Accessory",
+   "Weight: 1"
+  ],
+  "image": "cards/4033.png"
+ },
+ {
+  "id": 4017,
+  "monster": "savage_babe",
+  "compound": "weapon",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "nn",
+    "__args": [
+     0.05
+    ]
+   }
+  ],
+  "name": "Savage Bebe Card",
+  "description": [
+   "Random chance to inflict Stun status on the target when dealing physical damage.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4017.png"
+ },
+ {
+  "id": 4044,
+  "monster": "smokie",
+  "compound": "accessory",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "sc",
+    "__args": [
+     0.12
+    ]
+   },
+   {
+    "__fn": "va",
+    "__args": [
+     0.03
+    ]
+   }
+  ],
+  "name": "Smokie Card",
+  "description": [
+   "Enables the use of Level 1 Hiding.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Accessory",
+   "Weight: 1"
+  ],
+  "image": "cards/4044.png"
+ },
+ {
+  "id": 4029,
+  "monster": "wolf",
+  "compound": "weapon",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "X",
+    "__args": [
+     0.03
+    ]
+   },
+   {
+    "__fn": "Me",
+    "__args": [
+     0.02
+    ]
+   }
+  ],
+  "name": "Wolf Card",
+  "description": [
+   "ATK +15",
+   "Critical +1",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4029.png"
+ },
+ {
+  "id": 4066,
+  "monster": "orc_warrior",
+  "compound": "shield",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "na",
+    "__args": [
+     0.08
+    ]
+   }
+  ],
+  "name": "Orc Warrior Card",
+  "description": [
+   "Decreases damage taken from monsters of Brute race by 30%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Shield",
+   "Weight: 1"
+  ],
+  "image": "cards/4066.png"
+ },
+ {
+  "id": 4060,
+  "monster": "goblin",
+  "compound": "weapon",
+  "tier": 3,
+  "bonuses": [
+   {
+    "__fn": "X",
+    "__args": [
+     0.08
+    ]
+   }
+  ],
+  "name": "Goblin Card",
+  "description": [
+   "Increases Physical Damage against enemies of Brute race by 20%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4060.png"
+ },
+ {
+  "id": 4091,
+  "monster": "kobold",
+  "compound": "weapon",
+  "tier": 3,
+  "bonuses": [
+   {
+    "__fn": "Me",
+    "__args": [
+     0.05
+    ]
+   }
+  ],
+  "name": "Kobold Card",
+  "description": [
+   "STR +1",
+   "Critical +4",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Accessory",
+   "Weight: 1"
+  ],
+  "image": "cards/4091.png"
+ },
+ {
+  "id": 4038,
+  "monster": "zombie",
+  "compound": "armor",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "it",
+    "__args": [
+     1
+    ]
+   }
+  ],
+  "name": "Zombie Card",
+  "description": [
+   "Increases HP Recovery Rate by 20%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Shoes",
+   "Weight: 1"
+  ],
+  "image": "cards/4038.png"
+ },
+ {
+  "id": 4085,
+  "monster": "orc_skeleton",
+  "compound": "weapon",
+  "tier": 3,
+  "bonuses": [
+   {
+    "__fn": "Dt",
+    "__args": [
+     0.12
+    ]
+   }
+  ],
+  "name": "Orc Skeleton Card",
+  "description": [
+   "Increases Physical Damage against enemies of Holy elemental by 20%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4085.png"
+ },
+ {
+  "id": 4054,
+  "monster": "angeling",
+  "compound": "armor",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "He",
+    "__args": [
+     60
+    ]
+   },
+   {
+    "__fn": "ra",
+    "__args": [
+     2
+    ]
+   }
+  ],
+  "name": "Angelring Card",
+  "description": [
+   "Blesses compounded Armor with the Holy elemental.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Armor",
+   "Weight: 1"
+  ],
+  "image": "cards/4054.png"
+ },
+ {
+  "id": 4174,
+  "monster": "deviling",
+  "compound": "garment",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "na",
+    "__args": [
+     0.12
+    ]
+   }
+  ],
+  "name": "Devilring Card",
+  "description": [
+   "Decreases damage taken from Neutral elemental attacks by 50%.",
+   "Increases damage taken from other elemental attacks by 50%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Garment",
+   "Weight: 1"
+  ],
+  "image": "cards/4174.png"
+ },
+ {
+  "id": 4047,
+  "monster": "ghostring",
+  "compound": "armor",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "ca",
+    "__args": [
+     0.12
+    ]
+   },
+   {
+    "__fn": "it",
+    "__args": [
+     -0.5
+    ]
+   }
+  ],
+  "name": "Ghostring Card",
+  "description": [
+   "Enchants compounded Armor with Ghost elemental.",
+   "Decreases HP Recovery Rate by 25%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Armor",
+   "Weight: 1"
+  ],
+  "image": "cards/4047.png"
+ },
+ {
+  "id": 4123,
+  "monster": "eddga",
+  "compound": "shoes",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "va",
+    "__args": [
+     0.12
+    ]
+   },
+   {
+    "__fn": "ra",
+    "__args": [
+     2
+    ]
+   }
+  ],
+  "name": "Eddga Card",
+  "description": [
+   "MaxHP -25%",
+   "Enables effect of the Endure skill so long as the Footgear to which this card is compounded is equipped.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Shoes",
+   "Weight: 1"
+  ],
+  "image": "cards/4123.png"
+ },
+ {
+  "id": 4143,
+  "monster": "orc_hero",
+  "compound": "headgear",
+  "tier": 3,
+  "bonuses": [
+   {
+    "__fn": "ra",
+    "__args": [
+     3
+    ]
+   },
+   {
+    "__fn": "He",
+    "__args": [
+     40
+    ]
+   }
+  ],
+  "name": "Orc Hero Card",
+  "description": [
+   "VIT +3",
+   "_______________________",
+   "Prevents Stun status.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Headgear",
+   "Weight: 1"
+  ],
+  "image": "cards/4143.png"
+ },
+ {
+  "id": 4144,
+  "monster": "osiris",
+  "compound": "accessory",
+  "tier": 3,
+  "bonuses": [
+   {
+    "__fn": "SP",
+    "__args": [
+     1
+    ]
+   }
+  ],
+  "name": "Osiris Card",
+  "description": [
+   "Restores HP and SP by 100% when resurrected.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Accessory",
+   "Weight: 1"
+  ],
+  "image": "cards/4144.png"
+ },
+ {
+  "id": 4147,
+  "monster": "baphomet",
+  "compound": "weapon",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "Ga",
+    "__args": [
+     0.2
+    ]
+   },
+   {
+    "__fn": "X",
+    "__args": [
+     0.1
+    ]
+   }
+  ],
+  "name": "Baphomet Card",
+  "description": [
+   "HIT -10",
+   "_______________________",
+   "Endows compounded weapon with damage that will splash 3x3 cells around the character with each attack.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4147.png"
+ },
+ {
+  "id": 4003,
+  "monster": "pupa",
+  "compound": "armor",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "He",
+    "__args": [
+     40
+    ]
+   }
+  ],
+  "name": "Pupa Card",
+  "description": [
+   "MaxHP +700",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Armor",
+   "Weight: 1"
+  ],
+  "image": "cards/4003.png"
+ },
+ {
+  "id": 4008,
+  "monster": "picky",
+  "compound": "armor",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "X",
+    "__args": [
+     0.03
+    ]
+   },
+   {
+    "__fn": "He",
+    "__args": [
+     10
+    ]
+   }
+  ],
+  "name": "Picky Card",
+  "description": [
+   "STR +1",
+   "ATK +10",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Armor",
+   "Weight: 1"
+  ],
+  "image": "cards/4008.png"
+ },
+ {
+  "id": 4007,
+  "monster": "peco_egg",
+  "compound": "armor",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "na",
+    "__args": [
+     0.03
+    ]
+   }
+  ],
+  "name": "Pecopeco Egg Card",
+  "description": [
+   "Increases Physical Damage against enemies of Formless race by 20%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4007.png"
+ },
+ {
+  "id": 4012,
+  "monster": "thief_bug_egg",
+  "compound": "armor",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "He",
+    "__args": [
+     25
+    ]
+   },
+   {
+    "__fn": "ra",
+    "__args": [
+     1
+    ]
+   }
+  ],
+  "name": "Thiefbug Egg Card",
+  "description": [
+   "MaxHP +400",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Shield",
+   "Weight: 1"
+  ],
+  "image": "cards/4012.png"
+ },
+ {
+  "id": 4019,
+  "monster": "hornet",
+  "compound": "weapon",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "X",
+    "__args": [
+     0.03
+    ]
+   },
+   {
+    "__fn": "Me",
+    "__args": [
+     0.01
+    ]
+   }
+  ],
+  "name": "Hornet Card",
+  "description": [
+   "STR +1",
+   "ATK +3",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4019.png"
+ },
+ {
+  "id": 4020,
+  "monster": "familiar",
+  "compound": "weapon",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "nn",
+    "__args": [
+     0.03
+    ]
+   }
+  ],
+  "name": "Familiar Card",
+  "description": [
+   "ATK +5",
+   "_______________________",
+   "Random chance to inflict Blind status on the target when dealing physical damage.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4020.png"
+ },
+ {
+  "id": 4023,
+  "monster": "baby_desert_wolf",
+  "compound": "weapon",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "Ze",
+    "__args": [
+     0.03
+    ]
+   }
+  ],
+  "name": "Baby Desert Wolf Card",
+  "description": [
+   "INT +1",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Armor",
+   "Weight: 1"
+  ],
+  "image": "cards/4023.png"
+ },
+ {
+  "id": 4024,
+  "monster": "plankton",
+  "compound": "weapon",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "nn",
+    "__args": [
+     0.04
+    ]
+   }
+  ],
+  "name": "Plankton Card",
+  "description": [
+   "ATK +5",
+   "_______________________",
+   "Random chance to inflict Sleep status on the target when dealing physical damage.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4024.png"
+ },
+ {
+  "id": 4266,
+  "monster": "eclipse",
+  "compound": "garment",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "He",
+    "__args": [
+     50
+    ]
+   },
+   {
+    "__fn": "ra",
+    "__args": [
+     1
+    ]
+   }
+  ],
+  "name": "Eclipse Card",
+  "description": [
+   "VIT +1",
+   "_______________________",
+   "When equipped with Lunatic Card:",
+   "FLEE +18",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Garment",
+   "Weight: 1"
+  ],
+  "image": "cards/4266.png"
+ },
+ {
+  "id": 4211,
+  "monster": "vocal",
+  "compound": "headgear",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "va",
+    "__args": [
+     0.06
+    ]
+   },
+   {
+    "__fn": "ca",
+    "__args": [
+     0.03
+    ]
+   }
+  ],
+  "name": "Vocal Card",
+  "description": [
+   "MDEF +3",
+   "_______________________",
+   "When equipped with Rocker Card:",
+   "FLEE +18",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Garment",
+   "Weight: 1"
+  ],
+  "image": "cards/4211.png"
+ },
+ {
+  "id": 4197,
+  "monster": "mastering",
+  "compound": "accessory",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "ca",
+    "__args": [
+     0.06
+    ]
+   },
+   {
+    "__fn": "Me",
+    "__args": [
+     0.03
+    ]
+   }
+  ],
+  "name": "Mastering Card",
+  "description": [
+   "LUK +1",
+   "_______________________",
+   "When equipped with Poring Card:",
+   "FLEE +18",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Garment",
+   "Weight: 1"
+  ],
+  "image": "cards/4197.png"
+ },
+ {
+  "id": 4128,
+  "monster": "golden_thief_bug",
+  "compound": "shield",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "na",
+    "__args": [
+     0.15
+    ]
+   }
+  ],
+  "name": "Golden Thiefbug Card",
+  "description": [
+   "Nullifies all magic attacks, including supportive skills, that target character.",
+   "Increases SP Consumption by 100%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Shield",
+   "Weight: 1"
+  ],
+  "image": "cards/4128.png"
+ },
+ {
+  "id": 4016,
+  "monster": "thief_bug",
+  "compound": "armor",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "ca",
+    "__args": [
+     0.03
+    ]
+   }
+  ],
+  "name": "Thief Bug Card",
+  "description": [
+   "AGI +1",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Armor",
+   "Weight: 1"
+  ],
+  "image": "cards/4016.png"
+ },
+ {
+  "id": 4026,
+  "monster": "thief_bug_female",
+  "compound": "weapon",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "Me",
+    "__args": [
+     0.02
+    ]
+   },
+   {
+    "__fn": "X",
+    "__args": [
+     0.02
+    ]
+   }
+  ],
+  "name": "Female Thiefbug Card",
+  "description": [
+   "AGI +1",
+   "FLEE +1",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4026.png"
+ },
+ {
+  "id": 4014,
+  "monster": "roda_frog",
+  "compound": "armor",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "He",
+    "__args": [
+     40
+    ]
+   }
+  ],
+  "name": "Roda Frog Card",
+  "description": [
+   "MaxHP +400",
+   "MaxSP +50",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Armor",
+   "Weight: 1"
+  ],
+  "image": "cards/4014.png"
+ },
+ {
+  "id": 4040,
+  "monster": "creamy",
+  "compound": "accessory",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "va",
+    "__args": [
+     0.04
+    ]
+   },
+   {
+    "__fn": "ca",
+    "__args": [
+     0.02
+    ]
+   }
+  ],
+  "name": "Creamy Card",
+  "description": [
+   "Enables the use of Level 1 Teleport.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Accessory",
+   "Weight: 1"
+  ],
+  "image": "cards/4040.png"
+ },
+ {
+  "id": 4030,
+  "monster": "mandragora",
+  "compound": "weapon",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "X",
+    "__args": [
+     0.05
+    ]
+   }
+  ],
+  "name": "Mandragora Card",
+  "description": [
+   "Increases Physical Damage against enemies of Wind elemental by 20%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4030.png"
+ },
+ {
+  "id": 4306,
+  "monster": "toad",
+  "compound": "garment",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "ca",
+    "__args": [
+     0.05
+    ]
+   }
+  ],
+  "name": "Toad Card",
+  "description": [
+   "Perfect Dodge +1",
+   "_______________________",
+   "When equipped with an Roda Frog Card:",
+   "FLEE +18",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Garment",
+   "Weight: 1"
+  ],
+  "image": "cards/4306.png"
+ },
+ {
+  "id": 4179,
+  "monster": "dragon_fly",
+  "compound": "garment",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "sm",
+    "__args": [
+     1
+    ]
+   },
+   {
+    "__fn": "ca",
+    "__args": [
+     0.02
+    ]
+   }
+  ],
+  "name": "Dragonfly Card",
+  "description": [
+   "AGI +1",
+   "_______________________",
+   "When equipped with Chonchon Card:",
+   "FLEE +18",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Garment",
+   "Weight: 1"
+  ],
+  "image": "cards/4179.png"
+ },
+ {
+  "id": 4028,
+  "monster": "tarou",
+  "compound": "accessory",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "ic",
+    "__args": [
+     2
+    ]
+   }
+  ],
+  "name": "Tarou Card",
+  "description": [
+   "STR +2",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Accessory",
+   "Weight: 1"
+  ],
+  "image": "cards/4028.png"
+ },
+ {
+  "id": 4069,
+  "monster": "drainliar",
+  "compound": "weapon",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "X",
+    "__args": [
+     0.05
+    ]
+   }
+  ],
+  "name": "Drainliar Card",
+  "description": [
+   "Increases Physical Damage against enemies of Water elemental by 20%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4069.png"
+ },
+ {
+  "id": 4296,
+  "monster": "cramp",
+  "compound": "headgear",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "wn",
+    "__args": [
+     0.12
+    ]
+   }
+  ],
+  "name": "Cramp Card",
+  "description": [
+   "Random chance to obtain certain amount of Zeny when defeating a monster.",
+   "_______________________",
+   "When equipped with Tarou Card:",
+   "STR +3",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Headgear",
+   "Weight: 1"
+  ],
+  "image": "cards/4296.png"
+ },
+ {
+  "id": 4027,
+  "monster": "kukre",
+  "compound": "accessory",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "sm",
+    "__args": [
+     2
+    ]
+   }
+  ],
+  "name": "Kukre Card",
+  "description": [
+   "AGI +2",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Accessory",
+   "Weight: 1"
+  ],
+  "image": "cards/4027.png"
+ },
+ {
+  "id": 4055,
+  "monster": "marina",
+  "compound": "weapon",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "nn",
+    "__args": [
+     0.05
+    ]
+   },
+   {
+    "__fn": "X",
+    "__args": [
+     0.02
+    ]
+   }
+  ],
+  "name": "Marina Card",
+  "description": [
+   "ATK +5",
+   "_______________________",
+   "Random chance to inflict Frozen status on the target when dealing physical damage.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4055.png"
+ },
+ {
+  "id": 4035,
+  "monster": "hydra",
+  "compound": "weapon",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "X",
+    "__args": [
+     0.05
+    ]
+   }
+  ],
+  "name": "Hydra Card",
+  "description": [
+   "Increases Physical Damage against enemies of Demi-Human race by 20%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4035.png"
+ },
+ {
+  "id": 4102,
+  "monster": "whisper",
+  "compound": "garment",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "ca",
+    "__args": [
+     0.08
+    ]
+   },
+   {
+    "__fn": "na",
+    "__args": [
+     -0.04
+    ]
+   }
+  ],
+  "name": "Whisper Card",
+  "description": [
+   "FLEE +20",
+   "_______________________",
+   "Increases damage taken from Ghost elemental attacks by 50%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Garment",
+   "Weight: 1"
+  ],
+  "image": "cards/4102.png"
+ },
+ {
+  "id": 4314,
+  "monster": "penomena",
+  "compound": "shield",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "na",
+    "__args": [
+     0.06
+    ]
+   }
+  ],
+  "name": "Penomena Card",
+  "description": [
+   "Decreases damage taken from Formless race by 30%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Shield",
+   "Weight: 1"
+  ],
+  "image": "cards/4314.png"
+ },
+ {
+  "id": 4089,
+  "monster": "sword_fish",
+  "compound": "armor",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "ra",
+    "__args": [
+     1
+    ]
+   },
+   {
+    "__fn": "na",
+    "__args": [
+     0.03
+    ]
+   }
+  ],
+  "name": "Swordfish Card",
+  "description": [
+   "DEF +1",
+   "_______________________",
+   "Enchants compounded Armor with Water elemental.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Armor",
+   "Weight: 1"
+  ],
+  "image": "cards/4089.png"
+ },
+ {
+  "id": 4073,
+  "monster": "pirate_skel",
+  "compound": "accessory",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "wn",
+    "__args": [
+     0.15
+    ]
+   }
+  ],
+  "name": "Pirate Skel Card",
+  "description": [
+   "Enables Level 5 Discount.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Accessory",
+   "Weight: 1"
+  ],
+  "image": "cards/4073.png"
+ },
+ {
+  "id": 4137,
+  "monster": "drake",
+  "compound": "weapon",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "ps",
+    "__args": [
+     0.15
+    ]
+   },
+   {
+    "__fn": "X",
+    "__args": [
+     0.05
+    ]
+   }
+  ],
+  "name": "Drake Card",
+  "description": [
+   "Nullifies reduction in damage against monsters resulting from monster's size.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4137.png"
+ },
+ {
+  "id": 4049,
+  "monster": "vadon",
+  "compound": "weapon",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "X",
+    "__args": [
+     0.05
+    ]
+   }
+  ],
+  "name": "Vadon Card",
+  "description": [
+   "Increases Physical Damage against enemies of Fire elemental by 20%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4049.png"
+ },
+ {
+  "id": 4061,
+  "monster": "cornutus",
+  "compound": "armor",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "ra",
+    "__args": [
+     1
+    ]
+   },
+   {
+    "__fn": "na",
+    "__args": [
+     0.03
+    ]
+   }
+  ],
+  "name": "Cornutus Card",
+  "description": [
+   "DEF +1",
+   "_______________________",
+   "Makes an armor indestructible in battle.",
+   "Armor can still be destroyed during upgrade attempts.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Armor",
+   "Weight: 1"
+  ],
+  "image": "cards/4061.png"
+ },
+ {
+  "id": 4095,
+  "monster": "marse",
+  "compound": "garment",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "ca",
+    "__args": [
+     0.05
+    ]
+   }
+  ],
+  "name": "Marse Card",
+  "description": [
+   "FLEE +5",
+   "_______________________",
+   "Decreases damage taken from Water elemental attacks by 30%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Garment",
+   "Weight: 1"
+  ],
+  "image": "cards/4095.png"
+ },
+ {
+  "id": 4077,
+  "monster": "phen",
+  "compound": "accessory",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "Ze",
+    "__args": [
+     0.04
+    ]
+   }
+  ],
+  "name": "Phen Card",
+  "description": [
+   "Skill casting cannot be interrupted.",
+   "Increases Variable Casting Time by 25%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Accessory",
+   "Weight: 1"
+  ],
+  "image": "cards/4077.png"
+ },
+ {
+  "id": 4093,
+  "monster": "obeaune",
+  "compound": "accessory",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "He",
+    "__args": [
+     25
+    ]
+   }
+  ],
+  "name": "Obeaune Card",
+  "description": [
+   "Enables the use of Level 1 Cure.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Accessory",
+   "Weight: 1"
+  ],
+  "image": "cards/4093.png"
+ },
+ {
+  "id": 4084,
+  "monster": "marine_sphere",
+  "compound": "accessory",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "Ga",
+    "__args": [
+     0.05
+    ]
+   }
+  ],
+  "name": "Marine Sphere Card",
+  "description": [
+   "Enables the use of Level 3 Magnum Break.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Accessory",
+   "Weight: 1"
+  ],
+  "image": "cards/4084.png"
+ },
+ {
+  "id": 4199,
+  "monster": "merman",
+  "compound": "accessory",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "it",
+    "__args": [
+     0.6
+    ]
+   }
+  ],
+  "name": "Merman Card",
+  "description": [
+   "Increases HP and SP Recovery Rate by 10%.",
+   "_______________________",
+   "When equipped with Cruiser Card, Anolian Card, Alligator Card and Dragon Tail Card:",
+   "AGI +5",
+   "DEX +3",
+   "Increases Ranged Physical Damage by 20%.",
+   "Perfect HIT +20%",
+   " ",
+   "When equipped by Archer classes:",
+   "Random chance to inflict Coma status on Brute monster when dealing physical damage.",
+   "Increases experience gained from defeating Brute race monsters by 5%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Shoes",
+   "Weight: 1"
+  ],
+  "image": "cards/4199.png"
+ },
+ {
+  "id": 4125,
+  "monster": "deviace",
+  "compound": "weapon",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "X",
+    "__args": [
+     0.06
+    ]
+   }
+  ],
+  "name": "Deviace Card",
+  "description": [
+   "Increases Physical Damage against enemies of Demi-Human, Brute, Plant and Insect race by 7%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4125.png"
+ },
+ {
+  "id": 4111,
+  "monster": "strouf",
+  "compound": "weapon",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "ps",
+    "__args": [
+     0.08
+    ]
+   }
+  ],
+  "name": "Strouf Card",
+  "description": [
+   "Increases Physical Damage against monsters of Demon race by 20%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4111.png"
+ },
+ {
+  "id": 4524,
+  "monster": "king_dramoh",
+  "compound": "headgear",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "ic",
+    "__args": [
+     2
+    ]
+   }
+  ],
+  "name": "King Dramoh Card",
+  "description": [
+   "STR +2",
+   "_______________________",
+   "When equipped by Swordman classes:",
+   "For each 3 Refine Levels:",
+   "STR +1",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Headgear",
+   "Weight: 1"
+  ],
+  "image": "cards/4524.png"
+ },
+ {
+  "id": 4525,
+  "monster": "kraken",
+  "compound": "garment",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "ca",
+    "__args": [
+     0.08
+    ]
+   },
+   {
+    "__fn": "Me",
+    "__args": [
+     0.03
+    ]
+   }
+  ],
+  "name": "Kraken Card",
+  "description": [
+   "FLEE +10",
+   "_______________________",
+   "Enables the use of Level 1 Hiding and Level 1 Raid.",
+   "Raid has a chance to inflict Bleeding status.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Garment",
+   "Weight: 1"
+  ],
+  "image": "cards/4525.png"
+ },
+ {
+  "id": 4037,
+  "monster": "snake",
+  "compound": "weapon",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "Me",
+    "__args": [
+     0.03
+    ]
+   },
+   {
+    "__fn": "X",
+    "__args": [
+     0.02
+    ]
+   }
+  ],
+  "name": "Snake Card",
+  "description": [
+   "ATK +5",
+   "_______________________",
+   "Random chance to inflict Poison status on the target when dealing physical damage.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4037.png"
+ },
+ {
+  "id": 4034,
+  "monster": "worm_tail",
+  "compound": "accessory",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "f1",
+    "__args": [
+     2
+    ]
+   }
+  ],
+  "name": "Wormtail Card",
+  "description": [
+   "DEX +2",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Accessory",
+   "Weight: 1"
+  ],
+  "image": "cards/4034.png"
+ },
+ {
+  "id": 4048,
+  "monster": "poison_spore",
+  "compound": "accessory",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "ic",
+    "__args": [
+     2
+    ]
+   }
+  ],
+  "name": "Poison Spore Card",
+  "description": [
+   "Enables the use of Level 3 Envenom.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Accessory",
+   "Weight: 1"
+  ],
+  "image": "cards/4048.png"
+ },
+ {
+  "id": 4052,
+  "monster": "elder_willow",
+  "compound": "headgear",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "nm",
+    "__args": [
+     2
+    ]
+   }
+  ],
+  "name": "Elder Willow Card",
+  "description": [
+   "INT +2",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Headgear",
+   "Weight: 1"
+  ],
+  "image": "cards/4052.png"
+ },
+ {
+  "id": 4074,
+  "monster": "bigfoot",
+  "compound": "shield",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "na",
+    "__args": [
+     0.03
+    ]
+   }
+  ],
+  "name": "Bigfoot Card",
+  "description": [
+   "Decreases damage taken from Insect race by 30%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Shield",
+   "Weight: 1"
+  ],
+  "image": "cards/4074.png"
+ },
+ {
+  "id": 4098,
+  "monster": "dokebi",
+  "compound": "armor",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "ca",
+    "__args": [
+     0.04
+    ]
+   },
+   {
+    "__fn": "va",
+    "__args": [
+     0.02
+    ]
+   }
+  ],
+  "name": "Dokkaebi Card",
+  "description": [
+   "DEF +1",
+   "_______________________",
+   "Enchants compounded Armor with Wind elemental.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Armor",
+   "Weight: 1"
+  ],
+  "image": "cards/4098.png"
+ },
+ {
+  "id": 4159,
+  "monster": "nine_tail",
+  "compound": "garment",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "sm",
+    "__args": [
+     2
+    ]
+   },
+   {
+    "__fn": "ca",
+    "__args": [
+     0.025
+    ]
+   }
+  ],
+  "name": "Nine Tail Card",
+  "description": [
+   "AGI +2",
+   "_______________________",
+   "Refine Level +9:",
+   "FLEE +20",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Garment",
+   "Weight: 1"
+  ],
+  "image": "cards/4159.png"
+ },
+ {
+  "id": 4283,
+  "monster": "greatest_general",
+  "compound": "accessory",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "He",
+    "__args": [
+     30
+    ]
+   },
+   {
+    "__fn": "ra",
+    "__args": [
+     1
+    ]
+   }
+  ],
+  "name": "Greatest General Card",
+  "description": [
+   "Add the chance of gaining Spirit Sphere or Coin when dealing physical damage.",
+   "_______________________",
+   "When equipped by Acolyte classes:",
+   "The chance is increased.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Accessory",
+   "Weight: 1"
+  ],
+  "image": "cards/4283.png"
+ },
+ {
+  "id": 4178,
+  "monster": "dragon_tail",
+  "compound": "garment",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "va",
+    "__args": [
+     0.04
+    ]
+   }
+  ],
+  "name": "Dragon Tail Card",
+  "description": [
+   "AGI +1",
+   "FLEE +10",
+   "_______________________",
+   "Increases damage of Double Strafe and Arrow Shower by 5%.",
+   "_______________________",
+   "When equipped with Cruiser Card, Anolian Card, Alligator Card and Merman Card:",
+   "AGI +5",
+   "DEX +3",
+   "Increases Ranged Physical Damage by 20%.",
+   "Perfect HIT +20%",
+   " ",
+   "When equipped by Archer classes:",
+   "Random chance to inflict Coma status on Brute monster when dealing physical damage.",
+   "Increases experience gained from defeating Brute race monsters by 5%.",
+   "_______________________",
+   "When equipped with Cruiser Card, Anolian Card, Alligator Card and Green Ferus Card:",
+   "DEX +5",
+   "Increases damage of Arrow Vulcan by 5%.",
+   "Increases damage of Musical Strike and Throw Arrow by 10%.",
+   " ",
+   "When equipped by Bard or Dancer classes:",
+   "Random chance to auto-cast Level 2 Tarot Card of Fate when wearer receiving melee physical attacks.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Garment",
+   "Weight: 1"
+  ],
+  "image": "cards/4178.png"
+ },
+ {
+  "id": 4183,
+  "monster": "vagabond_wolf",
+  "compound": "garment",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "ic",
+    "__args": [
+     1
+    ]
+   },
+   {
+    "__fn": "X",
+    "__args": [
+     0.04
+    ]
+   }
+  ],
+  "name": "Wandering Wolf Card",
+  "description": [
+   "STR +1",
+   "_______________________",
+   "When equipped with Wolf Card:",
+   "FLEE +18",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Garment",
+   "Weight: 1"
+  ],
+  "image": "cards/4183.png"
+ },
+ {
+  "id": 4131,
+  "monster": "moonlight",
+  "compound": "shoes",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "va",
+    "__args": [
+     0.08
+    ]
+   },
+   {
+    "__fn": "om",
+    "__args": [
+     0.6
+    ]
+   }
+  ],
+  "name": "Moonlight Flower Card",
+  "description": [
+   "Enables faster movement speed so long as the Footgear to which this card is compounded is equipped.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Shoes",
+   "Weight: 1"
+  ],
+  "image": "cards/4131.png"
+ },
+ {
+  "id": 4025,
+  "monster": "skeleton",
+  "compound": "weapon",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "X",
+    "__args": [
+     0.04
+    ]
+   },
+   {
+    "__fn": "nn",
+    "__args": [
+     0.02
+    ]
+   }
+  ],
+  "name": "Skeleton Card",
+  "description": [
+   "ATK +10",
+   "_______________________",
+   "Random chance to inflict Stun status on the target when dealing physical damage.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4025.png"
+ },
+ {
+  "id": 4094,
+  "monster": "skel_archer",
+  "compound": "weapon",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "Me",
+    "__args": [
+     0.02
+    ]
+   },
+   {
+    "__fn": "Ca",
+    "__args": [
+     0.05
+    ]
+   }
+  ],
+  "name": "Archer Skeleton Card",
+  "description": [
+   "Increases Ranged Physical Damage by 10%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4094.png"
+ },
+ {
+  "id": 4086,
+  "monster": "skel_soldier",
+  "compound": "weapon",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "Me",
+    "__args": [
+     0.05
+    ]
+   }
+  ],
+  "name": "Soldier Skeleton Card",
+  "description": [
+   "Critical +9",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4086.png"
+ },
+ {
+  "id": 4090,
+  "monster": "munak",
+  "compound": "shield",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "ra",
+    "__args": [
+     2
+    ]
+   }
+  ],
+  "name": "Munak Card",
+  "description": [
+   "DEF +1",
+   "_______________________",
+   "Increases resistance against Stone Curse status by 15%.",
+   "Decreases damage taken from Earth elemental attacks by 5%.",
+   "_______________________",
+   "When equipped with Bongun Card and Yao Jun Card:",
+   "All Basic Stats +1",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Shield",
+   "Weight: 1"
+  ],
+  "image": "cards/4090.png"
+ },
+ {
+  "id": 4212,
+  "monster": "bon_gun",
+  "compound": "accessory",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "p1",
+    "__args": [
+     2
+    ]
+   }
+  ],
+  "name": "Bongun Card",
+  "description": [
+   "Random chance to auto-cast Level 1 Bash on the target when dealing physical damage.",
+   "The Bash skill shoves the enemy 5 cells back.",
+   "Increases damage taken from Munak monsters by 100%.",
+   "_______________________",
+   "When equipped with Munak Card and Yao Jun Card:",
+   "All Basic Stats +1",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Accessory",
+   "Weight: 1"
+  ],
+  "image": "cards/4212.png"
+ },
+ {
+  "id": 4100,
+  "monster": "sohee",
+  "compound": "shoes",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "Ze",
+    "__args": [
+     0.04
+    ]
+   },
+   {
+    "__fn": "He",
+    "__args": [
+     15
+    ]
+   }
+  ],
+  "name": "Sohee Card",
+  "description": [
+   "MaxSP +15%",
+   "Increases SP Recovery Rate by 3%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Shoes",
+   "Weight: 1"
+  ],
+  "image": "cards/4100.png"
+ },
+ {
+  "id": 4103,
+  "monster": "horong",
+  "compound": "accessory",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "Ga",
+    "__args": [
+     0.04
+    ]
+   }
+  ],
+  "name": "Horong Card",
+  "description": [
+   "Enables the use of Level 1 Sight.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Accessory",
+   "Weight: 1"
+  ],
+  "image": "cards/4103.png"
+ },
+ {
+  "id": 4221,
+  "monster": "skeleton_general",
+  "compound": "shoes",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "va",
+    "__args": [
+     0.06
+    ]
+   },
+   {
+    "__fn": "Dt",
+    "__args": [
+     0.05
+    ]
+   }
+  ],
+  "name": "Skeleton General Card",
+  "description": [
+   "Increases experience gained from defeating Insect race monsters by 10%.",
+   "Increases Physical Damage taken from Insect race by 20%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Shoes",
+   "Weight: 1"
+  ],
+  "image": "cards/4221.png"
+ },
+ {
+  "id": 4290,
+  "monster": "cat_o_nine_tail",
+  "compound": "shoes",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "He",
+    "__args": [
+     50
+    ]
+   },
+   {
+    "__fn": "it",
+    "__args": [
+     0.5
+    ]
+   }
+  ],
+  "name": "Cat O' Nine Tails Card",
+  "description": [
+   "MDEF +3",
+   "_______________________",
+   "Adds 5% chance of reflecting magic damage.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Shoes",
+   "Weight: 1"
+  ],
+  "image": "cards/4290.png"
+ },
+ {
+  "id": 4328,
+  "monster": "hyegun",
+  "compound": "garment",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "na",
+    "__args": [
+     0.06
+    ]
+   },
+   {
+    "__fn": "ca",
+    "__args": [
+     0.03
+    ]
+   }
+  ],
+  "name": "Yao Jun Card",
+  "description": [
+   "FLEE +15",
+   "Critical +1",
+   "_______________________",
+   "When equipped with Munak Card and Bongun Card:",
+   "All Basic Stats +1",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Garment",
+   "Weight: 1"
+  ],
+  "image": "cards/4328.png"
+ },
+ {
+  "id": 4041,
+  "monster": "coco",
+  "compound": "headgear",
+  "tier": 3,
+  "bonuses": [
+   {
+    "__fn": "ra",
+    "__args": [
+     1
+    ]
+   },
+   {
+    "__fn": "He",
+    "__args": [
+     20
+    ]
+   }
+  ],
+  "name": "Coco Card",
+  "description": [
+   "DEF +1",
+   "_______________________",
+   "Increases resistance against Sleep status by 20%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Headgear",
+   "Weight: 1"
+  ],
+  "image": "cards/4041.png"
+ },
+ {
+  "id": 4118,
+  "monster": "petite",
+  "compound": "weapon",
+  "tier": 3,
+  "bonuses": [
+   {
+    "__fn": "X",
+    "__args": [
+     0.05
+    ]
+   }
+  ],
+  "name": "Earth Petite Card",
+  "description": [
+   "Increases Physical Damage against enemies of Dragon race by 20%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4118.png"
+ },
+ {
+  "id": 4120,
+  "monster": "petite_sky",
+  "compound": "shield",
+  "tier": 3,
+  "bonuses": [
+   {
+    "__fn": "na",
+    "__args": [
+     0.04
+    ]
+   }
+  ],
+  "name": "Sky Petite Card",
+  "description": [
+   "Decreases damage taken from Dragon race by 30%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Shield",
+   "Weight: 1"
+  ],
+  "image": "cards/4120.png"
+ },
+ {
+  "id": 4080,
+  "monster": "flora",
+  "compound": "weapon",
+  "tier": 3,
+  "bonuses": [
+   {
+    "__fn": "X",
+    "__args": [
+     0.05
+    ]
+   }
+  ],
+  "name": "Flora Card",
+  "description": [
+   "Increases Physical Damage against enemies of Fish race by 20%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4080.png"
+ },
+ {
+  "id": 4075,
+  "monster": "argos",
+  "compound": "shield",
+  "tier": 3,
+  "bonuses": [
+   {
+    "__fn": "ra",
+    "__args": [
+     1
+    ]
+   },
+   {
+    "__fn": "na",
+    "__args": [
+     0.02
+    ]
+   }
+  ],
+  "name": "Argos Card",
+  "description": [
+   "DEF +1",
+   "_______________________",
+   "Increases resistance against Stone Curse status by 20%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Shield",
+   "Weight: 1"
+  ],
+  "image": "cards/4075.png"
+ },
+ {
+  "id": 4114,
+  "monster": "argiope",
+  "compound": "armor",
+  "tier": 3,
+  "bonuses": [
+   {
+    "__fn": "ra",
+    "__args": [
+     1
+    ]
+   },
+   {
+    "__fn": "He",
+    "__args": [
+     25
+    ]
+   }
+  ],
+  "name": "Argiope Card",
+  "description": [
+   "DEF +1",
+   "_______________________",
+   "Enchants compounded Armor with Poison elemental.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Armor",
+   "Weight: 1"
+  ],
+  "image": "cards/4114.png"
+ },
+ {
+  "id": 4292,
+  "monster": "kobold_archer",
+  "compound": "weapon",
+  "tier": 3,
+  "bonuses": [
+   {
+    "__fn": "Me",
+    "__args": [
+     0.02
+    ]
+   },
+   {
+    "__fn": "Ca",
+    "__args": [
+     0.1
+    ]
+   }
+  ],
+  "name": "Kobold Archer Card",
+  "description": [
+   "Increases Critical Damage by 10%.",
+   "Critical +7 when attacking Plant monster.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4292.png"
+ },
+ {
+  "id": 4291,
+  "monster": "kobold_leader",
+  "compound": "weapon",
+  "tier": 3,
+  "bonuses": [
+   {
+    "__fn": "X",
+    "__args": [
+     0.08
+    ]
+   },
+   {
+    "__fn": "Me",
+    "__args": [
+     0.03
+    ]
+   }
+  ],
+  "name": "Kobold Leader Card",
+  "description": [
+   "Increases Physical Damage against Kobold monsters by 30%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4291.png"
+ },
+ {
+  "id": 95061,
+  "monster": "goblin_1",
+  "compound": "weapon",
+  "tier": 3,
+  "bonuses": [
+   {
+    "__fn": "Me",
+    "__args": [
+     0.04
+    ]
+   },
+   {
+    "__fn": "Ca",
+    "__args": [
+     0.08
+    ]
+   }
+  ]
+ },
+ {
+  "id": 95062,
+  "monster": "goblin_2",
+  "compound": "armor",
+  "tier": 3,
+  "bonuses": [
+   {
+    "__fn": "He",
+    "__args": [
+     30
+    ]
+   }
+  ]
+ },
+ {
+  "id": 95063,
+  "monster": "goblin_3",
+  "compound": "shoes",
+  "tier": 3,
+  "bonuses": [
+   {
+    "__fn": "va",
+    "__args": [
+     0.05
+    ]
+   }
+  ]
+ },
+ {
+  "id": 95064,
+  "monster": "goblin_4",
+  "compound": "shield",
+  "tier": 3,
+  "bonuses": [
+   {
+    "__fn": "na",
+    "__args": [
+     0.03
+    ]
+   }
+  ]
+ },
+ {
+  "id": 95065,
+  "monster": "goblin_5",
+  "compound": "garment",
+  "tier": 3,
+  "bonuses": [
+   {
+    "__fn": "ca",
+    "__args": [
+     0.03
+    ]
+   }
+  ]
+ },
+ {
+  "id": 95092,
+  "monster": "kobold_2",
+  "compound": "headgear",
+  "tier": 3,
+  "bonuses": [
+   {
+    "__fn": "Ze",
+    "__args": [
+     0.05
+    ]
+   }
+  ]
+ },
+ {
+  "id": 95093,
+  "monster": "kobold_3",
+  "compound": "accessory",
+  "tier": 3,
+  "bonuses": [
+   {
+    "__fn": "X",
+    "__args": [
+     0.05
+    ]
+   }
+  ]
+ },
+ {
+  "id": 4157,
+  "monster": "goblin_archer",
+  "compound": "weapon",
+  "tier": 3,
+  "bonuses": [
+   {
+    "__fn": "Me",
+    "__args": [
+     0.02
+    ]
+   },
+   {
+    "__fn": "Ca",
+    "__args": [
+     0.1
+    ]
+   }
+  ],
+  "name": "Goblin Archer Card",
+  "description": [
+   "Increases Critical Damage by 10%.",
+   "Critical +7 when attacking Undead monster.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4157.png"
+ },
+ {
+  "id": 4156,
+  "monster": "goblin_steam",
+  "compound": "weapon",
+  "tier": 3,
+  "bonuses": [
+   {
+    "__fn": "Me",
+    "__args": [
+     0.02
+    ]
+   },
+   {
+    "__fn": "Ca",
+    "__args": [
+     0.1
+    ]
+   }
+  ],
+  "name": "Goblin Steamrider Card",
+  "description": [
+   "Increases Critical Damage by 10%.",
+   "Critical +7 when attacking Formless monster.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4156.png"
+ },
+ {
+  "id": 4155,
+  "monster": "goblin_leader",
+  "compound": "weapon",
+  "tier": 3,
+  "bonuses": [
+   {
+    "__fn": "X",
+    "__args": [
+     0.08
+    ]
+   },
+   {
+    "__fn": "Me",
+    "__args": [
+     0.03
+    ]
+   }
+  ],
+  "name": "Goblin Leader Card",
+  "description": [
+   "Increases Physical Damage against Goblin monsters by 30%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4155.png"
+ },
+ {
+  "id": 300297,
+  "monster": "goblin_king",
+  "compound": "shoes",
+  "tier": 3,
+  "bonuses": [
+   {
+    "__fn": "X",
+    "__args": [
+     0.1
+    ]
+   }
+  ],
+  "name": "Goblin King Card",
+  "description": [
+   "ATK +10%",
+   "_______________________",
+   "Increases Physical Damage against monsters of Brute race by 35%.",
+   "Increases Damage taken from monsters of Brute race by 10%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Shoes",
+   "Weight: 1"
+  ],
+  "image": "cards/300297.png"
+ },
+ {
+  "id": 4195,
+  "monster": "leaf_cat",
+  "compound": "armor",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "na",
+    "__args": [
+     0.05
+    ]
+   }
+  ],
+  "name": "Leaf Cat Card",
+  "description": [
+   "Random chance a defeated Fish monster will drop Crystal Blue.",
+   "Decreases damage taken from Water elemental attacks by 10%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Headgear",
+   "Weight: 1"
+  ],
+  "image": "cards/4195.png"
+ },
+ {
+  "id": 4172,
+  "monster": "the_paper",
+  "compound": "weapon",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "Ca",
+    "__args": [
+     0.2
+    ]
+   }
+  ],
+  "name": "The Paper Card",
+  "description": [
+   "Increases Critical Damage by 20%.",
+   "Drains 1 SP on each attack.",
+   "_______________________",
+   "When equipped with Wanderer Card, Wild Rose Card, Shinobi Card and Zhu Po Long Card:",
+   "AGI +5",
+   "STR +5",
+   "Increases Attack Speed (decreases After Attack Delay by 5%).",
+   "Increases movement speed.",
+   "Restores SP by 1 on each attack.",
+   "Disable the Auto-Intimidate ability of the Wanderer Card",
+   " ",
+   "When equipped by Thief classes:",
+   "Nullifies Gemstone requirement of certain skills.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4172.png"
+ },
+ {
+  "id": 4287,
+  "monster": "kapha",
+  "compound": "garment",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "na",
+    "__args": [
+     0.04
+    ]
+   },
+   {
+    "__fn": "He",
+    "__args": [
+     30
+    ]
+   }
+  ],
+  "name": "Kapha Card",
+  "description": [
+   "Up to max +5 Refine Level:",
+   "MDEF +8",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Garment",
+   "Weight: 1"
+  ],
+  "image": "cards/4287.png"
+ },
+ {
+  "id": 4225,
+  "monster": "stone_shooter",
+  "compound": "accessory",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "X",
+    "__args": [
+     0.05
+    ]
+   }
+  ],
+  "name": "Stone Shooter Card",
+  "description": [
+   "HIT +10",
+   "ATK +10",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Weapon",
+   "Weight: 1"
+  ],
+  "image": "cards/4225.png"
+ },
+ {
+  "id": 4239,
+  "monster": "iron_fist",
+  "compound": "weapon",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "Sn",
+    "__args": [
+     0.08
+    ]
+   }
+  ],
+  "name": "Iron Fist Card",
+  "description": [
+   "Increases experience gained from defeating Formless race monsters by 10%.",
+   "Increases Physical Damage taken from Formless race by 20%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Shoes",
+   "Weight: 1"
+  ],
+  "image": "cards/4239.png"
+ },
+ {
+  "id": 4210,
+  "monster": "wanderer",
+  "compound": "shoes",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "ca",
+    "__args": [
+     0.06
+    ]
+   },
+   {
+    "__fn": "va",
+    "__args": [
+     0.04
+    ]
+   }
+  ],
+  "name": "Wanderer Card",
+  "description": [
+   "Random chance to auto-cast Level 1 Intimidate on the target when dealing physical damage.",
+   "_______________________",
+   "When equipped by Thief classes:",
+   "FLEE +20",
+   "_______________________",
+   "When equipped with Wild Rose Card, Shinobi Card, Zhu Po Long Card and The Paper Card:",
+   "AGI +5",
+   "STR +5",
+   "Increases Attack Speed (decreases After Attack Delay by 5%).",
+   "Increases movement speed.",
+   "Restores SP by 1 on each attack.",
+   "Disable the Auto-Intimidate ability of the Wanderer Card",
+   " ",
+   "When equipped by Thief classes:",
+   "Disables Gemstone requirement of certain skills.",
+   "_______________________",
+   "When equipped with Wild Rose Card, Shinobi Card, Stainer Card and Wickebine Tres Card:",
+   "STR +6",
+   "AGI +4",
+   "Increases damage of Backstab by 10%.",
+   "Random chance to auto-cast Level 5 Strip Armor if Level 5 Strip Armor is learned.",
+   " ",
+   "When equipped by Rogue classes:",
+   "Decreases SP Consumption by 20%.",
+   "Disables the Auto-Intimidate ability of the Wanderer Card.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Garment",
+   "Weight: 1"
+  ],
+  "image": "cards/4210.png"
+ },
+ {
+  "id": 4259,
+  "monster": "wooden_golem",
+  "compound": "armor",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "ra",
+    "__args": [
+     2
+    ]
+   },
+   {
+    "__fn": "it",
+    "__args": [
+     1
+    ]
+   }
+  ],
+  "name": "Wooden Golem Card",
+  "description": [
+   "DEF +1",
+   "_______________________",
+   "Increases HP Recovery Rate by 30%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Armor",
+   "Weight: 1"
+  ],
+  "image": "cards/4259.png"
+ },
+ {
+  "id": 4227,
+  "monster": "spring_rabbit",
+  "compound": "accessory",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "Sl",
+    "__args": [
+     0.5
+    ]
+   }
+  ],
+  "name": "Spring Rabbit Card",
+  "description": [
+   "Random chance a defeated Brute monster will drop Monster's Feed or Meat.",
+   "Increases recovery amount gained from Meat and Monster's Feed by 50%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Accessory",
+   "Weight: 1"
+  ],
+  "image": "cards/4227.png"
+ },
+ {
+  "id": 4217,
+  "monster": "live_peach_tree",
+  "compound": "headgear",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "it",
+    "__args": [
+     1.2
+    ]
+   }
+  ],
+  "name": "Enchanted Peach Tree Card",
+  "description": [
+   "Random chance to auto-cast Level 1 Heal on the user when dealing physical damage.",
+   "If the user has mastered the skill at Level 10, it will cast Level 10 Heal.",
+   "_______________________",
+   "When equipped with Rideword Card, Cookie Card, Fur Seal Card and Geographer Card:",
+   "VIT +10",
+   "Decreases Variable Casting Time by 10%.",
+   "Decreases SP Consumption by 10%.",
+   " ",
+   "When equipped by Acolyte classes:",
+   "Decreases damage taken from Undead elemental and Demon race monsters by 30%.",
+   "Increases experience gained from defeating Undead elemental and Demon race monsters by 5%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Shield",
+   "Weight: 1"
+  ],
+  "image": "cards/4217.png"
+ },
+ {
+  "id": 4372,
+  "monster": "bacsojin",
+  "compound": "headgear",
+  "tier": 2,
+  "bonuses": [
+   {
+    "__fn": "Cs",
+    "__args": [
+     0.08
+    ]
+   },
+   {
+    "__fn": "it",
+    "__args": [
+     1
+    ]
+   }
+  ],
+  "name": "White Lady Card",
+  "description": [
+   "Increases Healing skills effectiveness by 30%.",
+   "Increases SP Consumption by 15%.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Headgear",
+   "Weight: 1"
+  ],
+  "image": "cards/4372.png"
+ },
+ {
+  "id": 4330,
+  "monster": "dark_snake_lord",
+  "compound": "headgear",
+  "tier": 1,
+  "bonuses": [
+   {
+    "__fn": "nm",
+    "__args": [
+     3
+    ]
+   },
+   {
+    "__fn": "Ze",
+    "__args": [
+     0.06
+    ]
+   }
+  ],
+  "name": "Dark Snake Lord Card",
+  "description": [
+   "INT +3",
+   "_______________________",
+   "Prevents Blind and Curse status.",
+   "_______________________",
+   "Type: Card",
+   "Compound on: Headgear",
+   "Weight: 1"
+  ],
+  "image": "cards/4330.png"
+ }
+]

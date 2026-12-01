@@ -1,0 +1,802 @@
+{
+ "prontera": {
+  "map": "prt_fild08",
+  "bgm": "field",
+  "waves": [
+   {
+    "from": 0,
+    "to": 90,
+    "pool": [
+     "poring",
+     "lunatic",
+     "fabre"
+    ],
+    "perSecond": 1.2,
+    "maxAlive": 40
+   },
+   {
+    "from": 90,
+    "to": 180,
+    "pool": [
+     "poring",
+     "lunatic",
+     "drops",
+     "picky",
+     "roda_frog"
+    ],
+    "perSecond": 2,
+    "maxAlive": 70
+   },
+   {
+    "from": 180,
+    "to": 300,
+    "pool": [
+     "drops",
+     "picky",
+     "roda_frog",
+     "condor",
+     "savage_babe"
+    ],
+    "perSecond": 2.8,
+    "maxAlive": 100
+   },
+   {
+    "from": 300,
+    "to": 420,
+    "pool": [
+     "condor",
+     "savage_babe",
+     "creamy",
+     "hornet",
+     "mandragora"
+    ],
+    "perSecond": 3.5,
+    "maxAlive": 140
+   },
+   {
+    "from": 420,
+    "to": 600,
+    "pool": [
+     "creamy",
+     "hornet",
+     "mandragora",
+     "baby_desert_wolf",
+     "rocker"
+    ],
+    "perSecond": 4.5,
+    "maxAlive": 180
+   },
+   {
+    "from": 600,
+    "to": 720,
+    "pool": [
+     "hornet",
+     "creamy",
+     "baby_desert_wolf",
+     "rocker"
+    ],
+    "perSecond": 5.5,
+    "maxAlive": 220
+   },
+   {
+    "from": 720,
+    "to": 900,
+    "pool": [
+     "creamy",
+     "baby_desert_wolf",
+     "rocker",
+     "hornet",
+     "mandragora"
+    ],
+    "perSecond": 7,
+    "maxAlive": 260
+   }
+  ],
+  "bosses": {
+   "__ref": "tO"
+  },
+  "runLength": {
+   "__ref": "sO"
+  },
+  "jobCap": 12,
+  "jobExp": 0.25
+ },
+ "sewer": {
+  "map": "prt_sewer",
+  "bgm": "sewer",
+  "waves": {
+   "__ref": "lO"
+  },
+  "runLength": 660,
+  "jobCap": 20,
+  "jobExp": 1,
+  "mood": "sewer",
+  "bosses": [
+   {
+    "t": 180,
+    "id": "tarou_bite"
+   },
+   {
+    "t": 180,
+    "id": "tarou_plague"
+   },
+   {
+    "t": 180,
+    "id": "tarou_burrow"
+   },
+   {
+    "t": 480,
+    "id": "golden_thief_bug"
+   }
+  ],
+  "ramp": {
+   "hp": 0.25,
+   "damage": 0.5,
+   "gems": 0.4,
+   "full": 240,
+   "early": {
+    "hp": 0.8,
+    "until": 60
+   }
+  }
+ },
+ "sunken": {
+  "map": "sunken_deck",
+  "bgm": "sunken",
+  "waves": [
+   {
+    "from": 0,
+    "to": 60,
+    "pool": [
+     "kukre",
+     "marina"
+    ],
+    "perSecond": 1.2,
+    "maxAlive": 45
+   },
+   {
+    "from": 60,
+    "to": 150,
+    "pool": [
+     "kukre",
+     "marina",
+     "hydra",
+     "whisper"
+    ],
+    "perSecond": 1.8,
+    "maxAlive": 68
+   },
+   {
+    "from": 150,
+    "to": 240,
+    "pool": [
+     "marina",
+     "hydra",
+     "whisper",
+     "sword_fish"
+    ],
+    "perSecond": 2.4,
+    "maxAlive": 90
+   },
+   {
+    "from": 240,
+    "to": 330,
+    "pool": [
+     "whisper",
+     "sword_fish",
+     "pirate_skel"
+    ],
+    "perSecond": 3,
+    "maxAlive": 113
+   },
+   {
+    "from": 330,
+    "to": 780,
+    "pool": [
+     "whisper",
+     "sword_fish",
+     "pirate_skel",
+     "hydra"
+    ],
+    "perSecond": 3.6,
+    "maxAlive": 135
+   }
+  ],
+  "bosses": [
+   {
+    "t": 180,
+    "id": "ghostring"
+   },
+   {
+    "t": 360,
+    "id": "penomena"
+   },
+   {
+    "t": 600,
+    "id": "drake"
+   }
+  ],
+  "runLength": 780,
+  "jobCap": 25,
+  "jobExp": 2,
+  "mood": "gloom",
+  "ramp": {
+   "hp": 0.15,
+   "damage": 0.4,
+   "gems": 0.3,
+   "full": 300,
+   "early": {
+    "hp": 0.33,
+    "until": 60
+   }
+  }
+ },
+ "sunken_story": {
+  "map": "sunken",
+  "bgm": "sunken",
+  "waves": [
+   {
+    "from": 0,
+    "to": 60,
+    "pool": [
+     "kukre",
+     "marina"
+    ],
+    "perSecond": 1.2,
+    "maxAlive": 45
+   },
+   {
+    "from": 60,
+    "to": 150,
+    "pool": [
+     "kukre",
+     "marina",
+     "hydra",
+     "whisper"
+    ],
+    "perSecond": 1.8,
+    "maxAlive": 68
+   },
+   {
+    "from": 150,
+    "to": 240,
+    "pool": [
+     "marina",
+     "hydra",
+     "whisper",
+     "sword_fish"
+    ],
+    "perSecond": 2.4,
+    "maxAlive": 90
+   },
+   {
+    "from": 240,
+    "to": 330,
+    "pool": [
+     "whisper",
+     "sword_fish",
+     "pirate_skel"
+    ],
+    "perSecond": 3,
+    "maxAlive": 113
+   },
+   {
+    "from": 330,
+    "to": 780,
+    "pool": [
+     "whisper",
+     "sword_fish",
+     "pirate_skel",
+     "hydra"
+    ],
+    "perSecond": 3.6,
+    "maxAlive": 135
+   }
+  ],
+  "bosses": [
+   {
+    "t": 180,
+    "id": "ghostring"
+   },
+   {
+    "t": 420,
+    "id": "drake"
+   }
+  ],
+  "runLength": 600,
+  "jobCap": 25,
+  "jobExp": 2,
+  "mood": "gloom",
+  "gate": {
+   "down": "H-H'",
+   "up": "H'-H",
+   "boss": "ghostring"
+  },
+  "mvpAt": [
+   302,
+   47
+  ],
+  "story": "sunken",
+  "jobWeapon": true,
+  "ramp": {
+   "hp": 0.1,
+   "damage": 0.35,
+   "gems": 0.5,
+   "full": 480
+  },
+  "hpGrowth": 600,
+  "mobHp": 0.5,
+  "bossHp": {
+   "ghostring": 1700,
+   "drake": 8000
+  },
+  "areas": [
+   {
+    "name": "Barco hundido 1F",
+    "x0": 0,
+    "y0": 0,
+    "x1": 200,
+    "y1": 200
+   },
+   {
+    "name": "Barco hundido 2F",
+    "x0": 200,
+    "y0": 0,
+    "x1": 400,
+    "y1": 200
+   },
+   {
+    "name": "Isla del barco hundido",
+    "x0": 400,
+    "y0": 0,
+    "x1": 540,
+    "y1": 140
+   }
+  ]
+ },
+ "byalan": {
+  "map": "byalan_field",
+  "bgm": "byalan",
+  "waves": {
+   "__ref": "dO"
+  },
+  "runLength": 900,
+  "jobCap": 31,
+  "jobExp": 1.8,
+  "mood": "sea",
+  "bosses": [
+   {
+    "t": 180,
+    "id": "deviace"
+   },
+   {
+    "t": 360,
+    "id": "strouf"
+   },
+   {
+    "t": 540,
+    "id": "king_dramoh"
+   },
+   {
+    "t": 720,
+    "id": "kraken"
+   }
+  ],
+  "ramp": {
+   "hp": 0.27,
+   "damage": 0.3,
+   "gems": 0.25,
+   "full": 450,
+   "early": {
+    "hp": 0.25,
+    "until": 60
+   }
+  },
+  "gemExp": 0.4
+ },
+ "payon": {
+  "map": "pay_fild08",
+  "bgm": "payon",
+  "waves": {
+   "__ref": "cO"
+  },
+  "runLength": 1020,
+  "start": [
+   144,
+   244
+  ],
+  "jobCap": 38,
+  "jobExp": 2.2,
+  "bosses": [
+   {
+    "t": 180,
+    "id": "angeling"
+   },
+   {
+    "t": 360,
+    "id": "deviling"
+   },
+   {
+    "t": 600,
+    "id": "vagabond_wolf"
+   },
+   {
+    "t": 840,
+    "id": "eddga"
+   }
+  ],
+  "ramp": {
+   "hp": 0.27,
+   "damage": 0.3,
+   "gems": 0.25,
+   "full": 450,
+   "early": {
+    "hp": 0.25,
+    "until": 60
+   }
+  },
+  "gemExp": 0.4
+ },
+ "payon_cave": {
+  "map": "payon_cave",
+  "bgm": "payon_cave",
+  "waves": {
+   "__ref": "uO"
+  },
+  "runLength": 1020,
+  "jobCap": 49,
+  "jobExp": 3,
+  "mood": "cave",
+  "bosses": [
+   {
+    "t": 180,
+    "id": "skeleton_general"
+   },
+   {
+    "t": 360,
+    "id": "cat_o_nine_tail"
+   },
+   {
+    "t": 600,
+    "id": "hyegun"
+   },
+   {
+    "t": 840,
+    "id": "moonlight"
+   }
+  ],
+  "ramp": {
+   "hp": 0.104,
+   "damage": 0.3,
+   "gems": 0.25,
+   "full": 450,
+   "early": {
+    "hp": 0.24,
+    "until": 60
+   }
+  },
+  "mobHpBy": {
+   "poporing": 2.4
+  },
+  "mobDmg": 0.75,
+  "gemExp": 0.42
+ },
+ "louyang": {
+  "map": "festival",
+  "bgm": "louyang",
+  "waves": {
+   "__ref": "mO"
+  },
+  "runLength": 1020,
+  "jobCap": 49,
+  "jobExp": 3,
+  "charExp": 0.02,
+  "season": true,
+  "climb": 3,
+  "start": [
+   136,
+   164
+  ],
+  "bosses": [
+   {
+    "t": 150,
+    "id": "dancing_dragon"
+   },
+   {
+    "t": 300,
+    "id": "live_peach_tree"
+   },
+   {
+    "t": 450,
+    "id": "wanderer"
+   },
+   {
+    "t": 600,
+    "id": "wooden_golem"
+   },
+   {
+    "t": 720,
+    "id": "rice_cake_boy"
+   },
+   {
+    "t": 720,
+    "id": "spring_rabbit"
+   },
+   {
+    "t": 840,
+    "id": "bacsojin"
+   }
+  ],
+  "rare": {
+   "id": "dark_snake_lord",
+   "t": 846,
+   "chance": 0.2
+  },
+  "bossLull": 15,
+  "ramp": {
+   "hp": 0.104,
+   "damage": 0.3,
+   "gems": 0.25,
+   "full": 450,
+   "early": {
+    "hp": 0.24,
+    "until": 60
+   }
+  },
+  "hpClimb": 1.75,
+  "bossHp": {
+   "dancing_dragon": 262500,
+   "live_peach_tree": 284375,
+   "wanderer": 306250,
+   "wooden_golem": 328125,
+   "rice_cake_boy": 350000,
+   "spring_rabbit": 350000,
+   "bacsojin": 1500000,
+   "dark_snake_lord": 3125000
+  },
+  "mobDmg": 0.75,
+  "gemExp": 0.42
+ },
+ "geffen": {
+  "map": "gef_fild08",
+  "bgm": "geffen",
+  "start": [
+   190,
+   119
+  ],
+  "waves": {
+   "__ref": "pO"
+  },
+  "runLength": 540,
+  "jobCap": 20,
+  "jobExp": 3,
+  "bosses": [
+   {
+    "t": 180,
+    "id": "gef_argiope"
+   },
+   {
+    "t": 360,
+    "id": "kobold_axe"
+   },
+   {
+    "t": 360,
+    "id": "kobold_hammer"
+   },
+   {
+    "t": 360,
+    "id": "kobold_mace"
+   },
+   {
+    "t": 540,
+    "id": "kobold_leader"
+   }
+  ],
+  "ramp": {
+   "hp": 0.104,
+   "damage": 0.3,
+   "gems": 0.25,
+   "full": 450,
+   "early": {
+    "hp": 0.24,
+    "until": 60
+   }
+  },
+  "climb": 2.059,
+  "hpClimb": 2.091,
+  "mobHp": 0.791,
+  "mobAtk": 0.857,
+  "mobDmg": 0.75,
+  "mobCurve": {
+   "like": "payon_cave",
+   "mult": 1.3
+  },
+  "bossHp": {
+   "kobold_leader": 1947368
+  },
+  "gemExp": 0.42
+ },
+ "goblin_camp": {
+  "map": "gef_fild09_sur",
+  "bgm": "geffen",
+  "start": [
+   200,
+   186
+  ],
+  "waves": {
+   "__ref": "fO"
+  },
+  "runLength": 540,
+  "jobCap": 20,
+  "jobExp": 3,
+  "bosses": [
+   {
+    "t": 180,
+    "id": "goblin_leader"
+   },
+   {
+    "t": 390,
+    "id": "goblin_king"
+   }
+  ],
+  "ramp": {
+   "hp": 0.104,
+   "damage": 0.3,
+   "gems": 0.25,
+   "full": 450,
+   "early": {
+    "hp": 0.24,
+    "until": 60
+   }
+  },
+  "climb": 2.059,
+  "hpClimb": 2.091,
+  "mobHp": 0.791,
+  "mobAtk": 0.857,
+  "mobDmg": 0.75,
+  "mobCurve": {
+   "like": "payon_cave",
+   "mult": 1.4949999999999999
+  },
+  "bossHp": {
+   "goblin_leader": 789474,
+   "goblin_king": 1473684
+  },
+  "gemExp": 0.68
+ },
+ "goblin_throne": {
+  "map": "goblin_pit",
+  "bgm": "geffen",
+  "waves": {
+   "__ref": "gO"
+  },
+  "runLength": 540,
+  "jobCap": 20,
+  "jobExp": 3,
+  "throne": true,
+  "bosses": [
+   {
+    "t": 1,
+    "id": "goblin_king_t"
+   }
+  ],
+  "mvpAt": [
+   80,
+   54
+  ],
+  "spawnAt": [
+   [
+    97,
+    80
+   ],
+   [
+    97,
+    97
+   ],
+   [
+    80,
+    97
+   ],
+   [
+    63,
+    97
+   ],
+   [
+    63,
+    80
+   ],
+   [
+    63,
+    63
+   ],
+   [
+    80,
+    63
+   ],
+   [
+    97,
+    63
+   ]
+  ],
+  "ramp": {
+   "hp": 0.104,
+   "damage": 0.3,
+   "gems": 0.25,
+   "full": 450,
+   "early": {
+    "hp": 0.24,
+    "until": 60
+   }
+  },
+  "climb": 2.059,
+  "hpClimb": 2.091,
+  "mobHp": 0.791,
+  "mobAtk": 0.857,
+  "mobDmg": 0.75,
+  "gemExp": 1,
+  "hordeWall": {
+   "x": 2560,
+   "y": 2560,
+   "half": 768
+  },
+  "mobCurve": {
+   "like": "payon_cave",
+   "mult": 1.6445
+  },
+  "bossHp": {
+   "goblin_king_t": 5263158
+  }
+ },
+ "prt_castle": {
+  "map": "prt_throne",
+  "bgm": "prontera",
+  "waves": {
+   "__ref": "hO"
+  },
+  "bosses": [
+   {
+    "t": 90,
+    "id": "high_orc"
+   }
+  ],
+  "runLength": 90,
+  "jobCap": 49,
+  "story": "castle",
+  "storyOnly": true,
+  "start": [
+   248,
+   92
+  ],
+  "reward": 22847,
+  "mood": "hall",
+  "spawnAt": [
+   [
+    69.5,
+    97
+   ]
+  ],
+  "ramp": {
+   "hp": 0.28,
+   "damage": 0.45,
+   "gems": 0.4,
+   "full": 300
+  }
+ },
+ "endless": {
+  "map": "endless",
+  "bgm": "endless",
+  "waves": [
+   {
+    "from": 0,
+    "to": 1000000000,
+    "pool": [
+     "poring"
+    ],
+    "perSecond": 0,
+    "maxAlive": 0
+   }
+  ],
+  "bosses": [],
+  "runLength": 1000000000
+ }
+}

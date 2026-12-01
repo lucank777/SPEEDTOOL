@@ -1,0 +1,1257 @@
+[
+ {
+  "id": "bash",
+  "name": "Bash",
+  "kind": "active",
+  "icon": "sm_bash",
+  "desc": [
+   "Golpe potente al enemigo más cercano. Sus cartas de daño le dan probabilidad de aturdir.",
+   "+3% daño y +10% alcance."
+  ],
+  "params": {
+   "cd": "F(.9)",
+   "dmg": "oe(183.75/Uf,.03)",
+   "range": "oe(100,.1)"
+  },
+  "bodyLen": 178
+ },
+ {
+  "id": "magnum",
+  "name": "Magnum Break",
+  "kind": "active",
+  "icon": "sm_magnum",
+  "desc": [
+   "Explosión de fuego a tu alrededor que repele enemigos.",
+   "+20% daño y +12% área."
+  ],
+  "params": {
+   "cd": "F(4)",
+   "dmg": "oe(28*1.3,.2)",
+   "radius": "oe(115*1.25,.12)"
+  },
+  "bodyLen": 312
+ },
+ {
+  "id": "sword_dance",
+  "name": "Sword Dance",
+  "kind": "active",
+  "icon": "kn_brandishspear",
+  "desc": [],
+  "params": {
+   "cd": "F(9)",
+   "dmg": "oe(14*Math.sqrt(9/3)*.65,.2)",
+   "radius": "oe(185,.08)"
+  },
+  "bodyLen": 471
+ },
+ {
+  "id": "provoke",
+  "name": "Provoke",
+  "kind": "active",
+  "icon": "sm_provoke",
+  "desc": [],
+  "params": {
+   "cd": "F(6)",
+   "dmg": "F(0)",
+   "radius": "oe(170,.08)"
+  },
+  "bodyLen": 377
+ },
+ {
+  "id": "demoralizing_shout",
+  "name": "Demoralizing Shout",
+  "kind": "active",
+  "icon": "dc_scream",
+  "desc": [],
+  "params": {
+   "cd": "F(6)",
+   "dmg": "oe(8*1.25,.15)",
+   "radius": "oe(170,.08)"
+  },
+  "bodyLen": 361
+ },
+ {
+  "id": "shield_bash",
+  "name": "Shield Bash",
+  "kind": "active",
+  "icon": "sm_shieldbash",
+  "desc": [
+   "+25% daño."
+  ],
+  "params": {
+   "cd": "F(10)",
+   "dmg": "oe(52,.25)",
+   "count": "F(1)",
+   "pierce": "F(99)",
+   "radius": "68"
+  },
+  "bodyLen": 622
+ },
+ {
+  "id": "endure",
+  "name": "Endure",
+  "kind": "active",
+  "icon": "sm_endure",
+  "desc": [],
+  "params": {},
+  "bodyLen": 470
+ },
+ {
+  "id": "hp_recovery",
+  "name": "Increase HP Recovery",
+  "kind": "active",
+  "icon": "sm_recovery",
+  "desc": [],
+  "params": {},
+  "bodyLen": 312
+ },
+ {
+  "id": "firebolt",
+  "name": "Fire Bolt",
+  "kind": "active",
+  "icon": "mg_firebolt",
+  "desc": [
+   "Bolas de fuego que caen del cielo sobre enemigos cercanos al azar. Cada nivel añade un bolt más (uno cada 4 mejoras, y sin cartas de daño).",
+   "+2 bolas.",
+   "+25% daño."
+  ],
+  "params": {
+   "cd": "F(1.3)",
+   "dmg": "Ai(e=>H1*.95*(1+.25*Math.floor(e/2)))",
+   "count": "lm(1,2)",
+   "range": "I1",
+   "delay": ".45"
+  },
+  "bodyLen": 242
+ },
+ {
+  "id": "coldbolt",
+  "name": "Cold Bolt",
+  "kind": "active",
+  "icon": "mg_coldbolt",
+  "desc": [
+   "Saetas de hielo que caen del cielo y ralentizan (pueden aprender a congelar). Cada nivel añade un bolt más (uno cada 4 mejoras, y sin cartas de daño).",
+   "+2 saetas.",
+   "+25% daño."
+  ],
+  "params": {
+   "cd": "F(1.6)",
+   "dmg": "Ai(e=>H1*(1+.25*Math.floor(e/2)))",
+   "count": "lm(2,2)",
+   "range": "I1",
+   "delay": ".45"
+  },
+  "bodyLen": 306
+ },
+ {
+  "id": "lightning",
+  "name": "Lightning Bolt",
+  "kind": "active",
+  "icon": "mg_lightningbolt",
+  "desc": [
+   "Rayos sobre enemigos aleatorios. Cada nivel añade un bolt más (uno cada 4 mejoras, y sin cartas de daño).",
+   "+2 rayos.",
+   "+25% daño."
+  ],
+  "params": {
+   "cd": "F(2.2)",
+   "dmg": "Ai(e=>H1*1.21*(1+.25*Math.floor((e-1)/2)))",
+   "count": "e=>1+Math.floor(e/2)",
+   "range": "I1",
+   "delay": ".45",
+   "cast": "!0"
+  },
+  "bodyLen": 249
+ },
+ {
+  "id": "soul_strike",
+  "name": "Soul Strike",
+  "kind": "active",
+  "icon": "mg_soulstrike",
+  "desc": [
+   "Almas que vuelan curvadas hacia el enemigo (eficaz contra fantasmas). Cada nivel añade un alma más.",
+   "+1 alma y +10% daño."
+  ],
+  "params": {
+   "cd": "F(1.7)",
+   "dmg": "Ai(oe(10.35*1.25,.1))",
+   "count": "F(1)",
+   "range": "420",
+   "delay": ".25"
+  },
+  "bodyLen": 345
+ },
+ {
+  "id": "napalm",
+  "name": "Napalm Beat",
+  "kind": "active",
+  "icon": "mg_napalmbeat",
+  "desc": [
+   "Golpe fantasma sobre el enemigo cercano y los de alrededor. Un instante después, un eco fantasma aturde 0,8 s a los de la zona (salvo jefes).",
+   "+20% daño y +10% área."
+  ],
+  "params": {
+   "cd": "F(1.2)",
+   "dmg": "Ai(oe(20*1.25*1.15,.2))",
+   "count": "F(1)",
+   "range": "380"
+  },
+  "bodyLen": 220
+ },
+ {
+  "id": "fire_wall",
+  "name": "Fire Wall",
+  "kind": "active",
+  "icon": "mg_firewall",
+  "desc": [
+   "Levanta un muro de fuego entre tú y los enemigos. Los que están dentro van un 25% más lentos.",
+   "+2 llamas, +15% daño, más duración y menos casteo."
+  ],
+  "params": {
+   "cd": "F(5)",
+   "dmg": "Ai(oe(10.35*j1,.15),ET)",
+   "duration": "a=>3+.4*a"
+  },
+  "bodyLen": 367
+ },
+ {
+  "id": "frost_diver",
+  "name": "Frost Diver",
+  "kind": "active",
+  "icon": "mg_frostdiver",
+  "desc": [
+   "Estela de hielo por el suelo que congela al enemigo. No hace daño: solo control.",
+   "+0,3 s de congelación."
+  ],
+  "params": {
+   "cd": "F(2.4)",
+   "dmg": "F(0)",
+   "count": "F(1)",
+   "range": "420",
+   "delay": ".55"
+  },
+  "bodyLen": 425
+ },
+ {
+  "id": "sight",
+  "name": "Sight",
+  "kind": "active",
+  "icon": "mg_sight",
+  "desc": [
+   "+1 llama y +15% daño."
+  ],
+  "params": {
+   "count": "e=>e+1",
+   "radius": "ZW",
+   "dmg": "Ai(oe(12.65*j1*1.2,.15),ET)"
+  },
+  "bodyLen": 640
+ },
+ {
+  "id": "thunderstorm",
+  "name": "Thunderstorm",
+  "kind": "active",
+  "icon": "mg_thunderstorm",
+  "desc": [
+   "Tormenta eléctrica sobre un grupo de enemigos.",
+   "+20% daño, +10% área y más casteo."
+  ],
+  "params": {
+   "cd": "F(5)",
+   "dmg": "Ai(oe(21.735*j1*1.25,.2))",
+   "area": "oe(95*Rd,.1)"
+  },
+  "bodyLen": 682
+ },
+ {
+  "id": "double_strafe",
+  "name": "Double Strafe",
+  "kind": "active",
+  "icon": "ac_double",
+  "desc": [
+   "Salva muy rápida de flechas que vuelan curvadas hacia el enemigo más cercano, alternando de lado.",
+   "+20% daño."
+  ],
+  "params": {
+   "cd": "F(.9)",
+   "dmg": "e=>56*.85/Uf*(1+.2*(e-1))",
+   "count": "F(2)",
+   "range": "600",
+   "mult": "vk()"
+  },
+  "bodyLen": 354
+ },
+ {
+  "id": "arrow_shower",
+  "name": "Arrow Shower",
+  "kind": "active",
+  "icon": "ac_shower",
+  "desc": [
+   "+1 andanada y +15% daño.",
+   "+15% daño."
+  ],
+  "params": {
+   "cd": "F(3.2)",
+   "dmg": "oe(22,.15)",
+   "range": "F(300)"
+  },
+  "bodyLen": 375
+ },
+ {
+  "id": "arrow_rain",
+  "name": "Arrow Rain",
+  "kind": "active",
+  "icon": "ac_arrowrain",
+  "desc": [
+   "Disparas una andanada de flechas al cielo que poco después cae sobre el grupo marcado.",
+   "+2 flechas y +15% daño."
+  ],
+  "params": {
+   "cd": "F(3.2)",
+   "dmg": "oe(18,.15)",
+   "area": "oe(92,.06)",
+   "delay": "e9"
+  },
+  "bodyLen": 594
+ },
+ {
+  "id": "retreat",
+  "name": "Retirada",
+  "kind": "active",
+  "icon": "ac_retreat",
+  "desc": [
+   "+20% daño."
+  ],
+  "params": {
+   "cd": "F(3)",
+   "dmg": "oe(20,.2)",
+   "range": "260"
+  },
+  "bodyLen": 439
+ },
+ {
+  "id": "arcane_shot",
+  "name": "Arcane Shot",
+  "kind": "active",
+  "icon": "ac_arcaneshot",
+  "desc": [
+   "Disparo arcano al centro del grupo más grande que tengas a tiro: al impactar suelta un pulso que atrae de golpe hacia él a los monstruos de alrededor (salvo jefes).",
+   "+20% daño."
+  ],
+  "params": {
+   "cd": "F(2.6)",
+   "dmg": "oe(19.8,.2)",
+   "count": "F(1)",
+   "range": "520",
+   "delay": "DM"
+  },
+  "bodyLen": 490
+ },
+ {
+  "id": "fire_arrow",
+  "name": "Flecha ígnea",
+  "kind": "active",
+  "icon": "ac_firearrow",
+  "desc": [
+   "Flecha de fuego en parábola sobre el enemigo más cercano: revienta como una bola de fuego que daña y quema a los del impacto, y salpica fuego más lejos que quema a los de alrededor.",
+   "+20% daño y +6% área."
+  ],
+  "params": {
+   "cd": "F(2.8)",
+   "dmg": "oe(12.1,.2)",
+   "count": "F(1)",
+   "range": "480",
+   "delay": "jM"
+  },
+  "bodyLen": 422
+ },
+ {
+  "id": "arrow_repel",
+  "name": "Arrow Repel",
+  "kind": "active",
+  "icon": "ac_chargearrow",
+  "desc": [
+   "+25% daño."
+  ],
+  "params": {
+   "cd": "F(3)",
+   "dmg": "oe(48,.25)",
+   "count": "F(1)",
+   "pierce": "F(99)",
+   "radius": "18"
+  },
+  "bodyLen": 285
+ },
+ {
+  "id": "concentration",
+  "name": "Improve Concentration",
+  "kind": "active",
+  "icon": "ac_concentration",
+  "desc": [
+   "Durante 10 s: +12% de AGI y de DEX."
+  ],
+  "params": {},
+  "bodyLen": 539
+ },
+ {
+  "id": "heal",
+  "name": "Heal",
+  "kind": "active",
+  "icon": "al_heal",
+  "desc": [
+   "+curación, +daño y +área."
+  ],
+  "params": {},
+  "bodyLen": 1304
+ },
+ {
+  "id": "holy_light",
+  "name": "Holy Light",
+  "kind": "active",
+  "icon": "al_holylight",
+  "desc": [
+   "Columna de luz sagrada sobre los jefes a la vista y, si no hay, sobre el grupo de enemigos más grande: golpe muy potente que también alcanza a los de alrededor (eficaz contra no-muertos y sombra).",
+   "+1 objetivo.",
+   "+35% daño."
+  ],
+  "params": {
+   "cd": "F(2.5)",
+   "dmg": "OM",
+   "count": "lm(1,3)",
+   "range": "480",
+   "delay": "Ou"
+  },
+  "bodyLen": 440
+ },
+ {
+  "id": "ruwach",
+  "name": "Ruwach",
+  "kind": "active",
+  "icon": "al_ruwach",
+  "desc": [
+   "+1 orbe y +35% daño."
+  ],
+  "params": {
+   "count": "o=>1+Math.ceil(o/2)",
+   "radius": "100",
+   "dmg": "b9"
+  },
+  "bodyLen": 477
+ },
+ {
+  "id": "decrease_agi",
+  "name": "Decrease AGI",
+  "kind": "active",
+  "icon": "al_decagi",
+  "desc": [],
+  "params": {
+   "cd": "F(5)",
+   "dmg": "oe(12.6,.15)",
+   "radius": "oe(170,.08)",
+   "cast": "(a,o)=>{e=a.runItems.deityLevel(\"decrease_agi\"),EW(a,a.player.x,a.player.y,o)}"
+  },
+  "bodyLen": 357
+ },
+ {
+  "id": "signum_crucis",
+  "name": "Signum Crucis",
+  "kind": "active",
+  "icon": "al_crucis",
+  "desc": [
+   "+15% daño y más duración."
+  ],
+  "params": {
+   "cd": "F(15)",
+   "dmg": "oe(10,.15)",
+   "duration": "oe(Yl.secs,.06)"
+  },
+  "bodyLen": 575
+ },
+ {
+  "id": "aqua_benedicta",
+  "name": "Aqua Benedicta",
+  "kind": "active",
+  "icon": "al_holywater",
+  "desc": [
+   "+15% daño y más duración."
+  ],
+  "params": {
+   "cd": "F(14)",
+   "dmg": "oe(8.1,.15)",
+   "duration": "oe(br.secs,.06)",
+   "area": "[Math.round(s),Math.round(n),Math.round(c*1.3)]"
+  },
+  "bodyLen": 1431
+ },
+ {
+  "id": "blessing",
+  "name": "Blessing",
+  "kind": "active",
+  "icon": "al_blessing",
+  "desc": [],
+  "params": {},
+  "bodyLen": 56
+ },
+ {
+  "id": "holy_smite",
+  "name": "Golpe sagrado",
+  "kind": "active",
+  "icon": "pr_macemastery",
+  "desc": [],
+  "params": {
+   "cd": "F(5)",
+   "dmg": "oe(390.99999999999994,.3)",
+   "count": "F(1)",
+   "range": "110"
+  },
+  "bodyLen": 427
+ },
+ {
+  "id": "envenom",
+  "name": "Envenom",
+  "kind": "active",
+  "icon": "tf_poison",
+  "desc": [
+   "Puñalada rápida que envenena (daño continuo). Con arco, dispara una flecha de veneno.",
+   "+20% daño y veneno."
+  ],
+  "params": {
+   "cd": "F(.5)",
+   "dmg": "oe(92/Uf,.2)",
+   "range": "F(85)"
+  },
+  "bodyLen": 209
+ },
+ {
+  "id": "sand_attack",
+  "name": "Sand Attack",
+  "kind": "active",
+  "icon": "tf_sprinklesand",
+  "desc": [],
+  "params": {
+   "cd": "F(2.4)",
+   "dmg": "oe(22,.2)",
+   "range": "oe(180,.06)"
+  },
+  "bodyLen": 267
+ },
+ {
+  "id": "throw_stone",
+  "name": "Throw Stone",
+  "kind": "active",
+  "icon": "tf_throwstone",
+  "desc": [
+   "Tira una piedra al enemigo más cercano: un buen golpe que lo aturde.",
+   "+25% daño y aturdimiento más largo."
+  ],
+  "params": {
+   "cd": "F(2.5)",
+   "dmg": "oe(32.4*1.05,.25)",
+   "count": "F(1)",
+   "radius": "11"
+  },
+  "bodyLen": 376
+ },
+ {
+  "id": "hiding",
+  "name": "Hiding",
+  "kind": "active",
+  "icon": "tf_hiding",
+  "desc": [],
+  "params": {},
+  "bodyLen": 546
+ },
+ {
+  "id": "poison_bomb",
+  "name": "Poison Bomb",
+  "kind": "active",
+  "icon": "tf_poisonbomb",
+  "desc": [
+   "+20% daño y +8% área."
+  ],
+  "params": {
+   "cd": "F(11.5)",
+   "dmg": "oe(12,.2)",
+   "count": "F(1)",
+   "range": "300",
+   "delay": "KM"
+  },
+  "bodyLen": 427
+ },
+ {
+  "id": "shadowstep",
+  "name": "Shadowstep",
+  "kind": "active",
+  "icon": "tf_shadowstep",
+  "desc": [],
+  "params": {},
+  "bodyLen": 1693
+ },
+ {
+  "id": "fan_of_knives",
+  "name": "Fan of Knives",
+  "kind": "active",
+  "icon": "tf_fanofknives",
+  "desc": [
+   "+20% daño y +10% área."
+  ],
+  "params": {
+   "cd": "F(5)",
+   "dmg": "oe(IT,.2)",
+   "radius": "oe(140,.1)"
+  },
+  "bodyLen": 275
+ },
+ {
+  "id": "caltrops",
+  "name": "Caltrops",
+  "kind": "active",
+  "icon": "tf_caltrops",
+  "desc": [
+   "Siembras un círculo de abrojos entre tú y los enemigos: los que lo pisan reciben daño y van más lentos.",
+   "+1 abrojo, +15% daño y más duración."
+  ],
+  "params": {
+   "cd": "F(9)",
+   "dmg": "oe(7,.15)",
+   "duration": "e=>4+.3*e"
+  },
+  "bodyLen": 218
+ },
+ {
+  "id": "mammonite",
+  "name": "Mammonite",
+  "kind": "active",
+  "icon": "mc_mammonite",
+  "desc": [
+   "Golpe de zeny muy potente al enemigo cercano.",
+   "+15% daño."
+  ],
+  "params": {
+   "cd": "F(4.5)",
+   "dmg": "ZM.dmg",
+   "count": "F(1)",
+   "range": "120"
+  },
+  "bodyLen": 447
+ },
+ {
+  "id": "cart_revolution",
+  "name": "Cart Revolution",
+  "kind": "active",
+  "icon": "mc_cartrevolution",
+  "desc": [
+   "Estrellas el carro contra un enemigo: golpea y lanza lejos a todos los que tiene alrededor.",
+   "+20% daño y +8% área."
+  ],
+  "params": {
+   "cd": "F(9)",
+   "dmg": "HT",
+   "count": "F(1)",
+   "range": "260",
+   "delay": "eC"
+  },
+  "bodyLen": 519
+ },
+ {
+  "id": "crazy_uproar",
+  "name": "Crazy Uproar",
+  "kind": "active",
+  "icon": "mc_loud",
+  "desc": [],
+  "params": {},
+  "bodyLen": 403
+ },
+ {
+  "id": "enlarge_weight",
+  "name": "Enlarge Weight Limit",
+  "kind": "active",
+  "icon": "mc_inccarry",
+  "desc": [
+   "Al bajar del 20% de vida plantas el carro: te curas un 20% de tu vida máxima, empujas a los de alrededor y recibes -80% de daño durante 4 s, pero te mueves un 25% más lento."
+  ],
+  "params": {},
+  "bodyLen": 650
+ },
+ {
+  "id": "zeny_rain",
+  "name": "Zeny Rain",
+  "kind": "active",
+  "icon": "mc_zenyrain",
+  "desc": [
+   "+20% daño."
+  ],
+  "params": {
+   "cd": "F(9)",
+   "dmg": "oe(11,.2)",
+   "area": "F(0)",
+   "delay": "ai.delay"
+  },
+  "bodyLen": 522
+ },
+ {
+  "id": "cart_rush",
+  "name": "Cart Rush",
+  "kind": "active",
+  "icon": "mc_cartrush",
+  "desc": [
+   "+20% daño."
+  ],
+  "params": {},
+  "bodyLen": 1280
+ },
+ {
+  "id": "vending",
+  "name": "Vending",
+  "kind": "active",
+  "icon": "mc_vending",
+  "desc": [
+   "+20% daño y +8% área."
+  ],
+  "params": {},
+  "bodyLen": 1885
+ },
+ {
+  "id": "tornado_kick",
+  "name": "Tornado Kick",
+  "kind": "active",
+  "icon": "tk_stormkick",
+  "desc": [
+   "Patada giratoria que golpea y repele a tu alrededor.",
+   "+20% daño y +10% área."
+  ],
+  "params": {
+   "cd": "F(2.2)",
+   "dmg": "oe(24,.2)",
+   "radius": "oe(105,.1)"
+  },
+  "bodyLen": 131
+ },
+ {
+  "id": "heel_drop",
+  "name": "Heel Drop",
+  "kind": "active",
+  "icon": "tk_downkick",
+  "desc": [],
+  "params": {
+   "cd": "F(2.6)",
+   "dmg": "oe(30,.2)",
+   "count": "F(1)",
+   "range": "140"
+  },
+  "bodyLen": 150
+ },
+ {
+  "id": "roundhouse",
+  "name": "Roundhouse",
+  "kind": "active",
+  "icon": "tk_turnkick",
+  "desc": [
+   "Patada circular que golpea y lanza a los de alrededor.",
+   "+20% daño y +10% área."
+  ],
+  "params": {
+   "cd": "F(1.8)",
+   "dmg": "oe(22,.2)",
+   "radius": "oe(95,.1)"
+  },
+  "bodyLen": 109
+ },
+ {
+  "id": "counter_kick",
+  "name": "Counter Kick",
+  "kind": "active",
+  "icon": "tk_counter",
+  "desc": [],
+  "params": {
+   "cd": "e=>Math.max(1,4-.4*e)",
+   "dmg": "oe(35,.25)",
+   "radius": "oe(90,.08)"
+  },
+  "bodyLen": 193
+ },
+ {
+  "id": "sprint",
+  "name": "Sprint",
+  "kind": "active",
+  "icon": "tk_run",
+  "desc": [],
+  "params": {},
+  "bodyLen": 198
+ },
+ {
+  "id": "shuriken",
+  "name": "Throw Shuriken",
+  "kind": "active",
+  "icon": "nj_syuriken",
+  "desc": [
+   "Shurikens que perforan.",
+   "+1 shuriken.",
+   "+25% daño."
+  ],
+  "params": {
+   "cd": "F(.8)",
+   "dmg": "e=>13*(1+.25*Math.floor(e/2))",
+   "count": "lm(1,2)",
+   "pierce": "e=>1+Math.floor(e/4)",
+   "radius": "12"
+  },
+  "bodyLen": 230
+ },
+ {
+  "id": "kunai",
+  "name": "Throw Kunai",
+  "kind": "active",
+  "icon": "nj_kunai",
+  "desc": [
+   "Abanico de kunais muy rápidos.",
+   "+1 kunai.",
+   "+20% daño."
+  ],
+  "params": {
+   "cd": "F(1.2)",
+   "dmg": "e=>11*(1+.2*Math.ceil((e-1)/2))",
+   "count": "e=>3+Math.floor(e/2)",
+   "radius": "10"
+  },
+  "bodyLen": 233
+ },
+ {
+  "id": "huuma",
+  "name": "Throw Huuma Shuriken",
+  "kind": "active",
+  "icon": "nj_huuma",
+  "desc": [
+   "Shuriken gigante que va y vuelve atravesándolo todo.",
+   "+20% daño."
+  ],
+  "params": {
+   "cd": "F(3)",
+   "dmg": "oe(26,.2)",
+   "count": "F(1)",
+   "pierce": "F(99)",
+   "radius": "28"
+  },
+  "bodyLen": 200
+ },
+ {
+  "id": "flaming_petals",
+  "name": "Flaming Petals",
+  "kind": "active",
+  "icon": "nj_kouenka",
+  "desc": [
+   "Pétalos de fuego que caen sobre un grupo.",
+   "+1 pétalo y +15% daño."
+  ],
+  "params": {
+   "cd": "F(2.8)",
+   "dmg": "oe(16,.15)",
+   "area": "oe(80,.06)"
+  },
+  "bodyLen": 195
+ },
+ {
+  "id": "lightning_strike",
+  "name": "Lightning Strike",
+  "kind": "active",
+  "icon": "nj_raigekisai",
+  "desc": [
+   "Descarga eléctrica a tu alrededor.",
+   "+20% daño y +10% área."
+  ],
+  "params": {
+   "cd": "F(4)",
+   "dmg": "oe(26,.2)",
+   "radius": "oe(130,.1)"
+  },
+  "bodyLen": 137
+ },
+ {
+  "id": "triple_action",
+  "name": "Triple Action",
+  "kind": "active",
+  "icon": "gs_tripleaction",
+  "desc": [
+   "Tres disparos en abanico.",
+   "+1 bala.",
+   "+25% daño."
+  ],
+  "params": {
+   "cd": "F(1)",
+   "dmg": "e=>12*(1+.25*Math.floor(e/2))",
+   "count": "lm(3,2)",
+   "radius": "9"
+  },
+  "bodyLen": 201
+ },
+ {
+  "id": "rapid_shower",
+  "name": "Rapid Shower",
+  "kind": "active",
+  "icon": "gs_rapidshower",
+  "desc": [
+   "Ráfaga de balas contra el enemigo más cercano.",
+   "+1 bala y +10% daño."
+  ],
+  "params": {
+   "cd": "F(1.6)",
+   "dmg": "oe(10,.1)",
+   "count": "e=>4+e",
+   "radius": "9"
+  },
+  "bodyLen": 192
+ },
+ {
+  "id": "spread_attack",
+  "name": "Spread Attack",
+  "kind": "active",
+  "icon": "gs_spreadattack",
+  "desc": [
+   "Escopetazo que alcanza a todos a tu alrededor.",
+   "+20% daño y +8% área."
+  ],
+  "params": {
+   "cd": "F(1.8)",
+   "dmg": "oe(26,.2)",
+   "radius": "oe(120,.08)"
+  },
+  "bodyLen": 141
+ },
+ {
+  "id": "desperado",
+  "name": "Desperado",
+  "kind": "active",
+  "icon": "gs_desperado",
+  "desc": [
+   "Disparas en todas direcciones a tu alrededor.",
+   "+1 ráfaga y +15% daño."
+  ],
+  "params": {
+   "cd": "F(4.5)",
+   "dmg": "oe(9,.15)",
+   "radius": "oe(140,.06)"
+  },
+  "bodyLen": 166
+ },
+ {
+  "id": "ground_drift",
+  "name": "Ground Drift",
+  "kind": "active",
+  "icon": "gs_grounddrift",
+  "desc": [
+   "Granada que explota sobre un grupo.",
+   "+20% daño y +10% área."
+  ],
+  "params": {
+   "cd": "F(3.2)",
+   "dmg": "oe(34,.2)",
+   "area": "F(0)",
+   "delay": ".5"
+  },
+  "bodyLen": 233
+ },
+ {
+  "id": "tracking",
+  "name": "Tracking",
+  "kind": "active",
+  "icon": "gs_tracking",
+  "desc": [
+   "Disparo certero al enemigo más fuerte a la vista.",
+   "+25% daño."
+  ],
+  "params": {
+   "cd": "F(3.5)",
+   "dmg": "oe(70,.25)",
+   "count": "F(1)"
+  },
+  "bodyLen": 206
+ },
+ {
+  "id": "sword_mastery",
+  "name": "Sword Mastery",
+  "kind": "passive",
+  "icon": "sm_sword",
+  "maxLevel": 5,
+  "desc": [
+   "+8% de daño."
+  ]
+ },
+ {
+  "id": "two_hand",
+  "name": "Two-Hand Mastery",
+  "kind": "passive",
+  "icon": "sm_twohand",
+  "maxLevel": 5,
+  "desc": [
+   "+8% de área y alcance."
+  ]
+ },
+ {
+  "id": "auto_berserk",
+  "name": "Auto Berserk",
+  "kind": "passive",
+  "icon": "sm_autoberserk",
+  "maxLevel": 3,
+  "desc": []
+ },
+ {
+  "id": "sp_recovery",
+  "name": "Increase SP Recovery",
+  "kind": "passive",
+  "icon": "mg_srecovery",
+  "maxLevel": 5,
+  "desc": [
+   "+6 de Celeridad."
+  ]
+ },
+ {
+  "id": "energy_coat",
+  "name": "Energy Coat",
+  "kind": "passive",
+  "icon": "mg_energycoat",
+  "maxLevel": 5,
+  "desc": [
+   "-6% de daño recibido."
+  ]
+ },
+ {
+  "id": "stone_curse",
+  "name": "Stone Curse",
+  "kind": "passive",
+  "icon": "mg_stonecurse",
+  "maxLevel": 5,
+  "desc": [
+   "+2% de probabilidad de petrificar al golpear."
+  ]
+ },
+ {
+  "id": "owls_eye",
+  "name": "Owl's Eye",
+  "kind": "passive",
+  "icon": "ac_owl",
+  "maxLevel": 5,
+  "desc": [
+   "+4% de probabilidad de crítico."
+  ]
+ },
+ {
+  "id": "vultures_eye",
+  "name": "Vulture's Eye",
+  "kind": "passive",
+  "icon": "ac_vulture",
+  "maxLevel": 5,
+  "desc": [
+   "+10% velocidad de proyectiles y +6% de área."
+  ]
+ },
+ {
+  "id": "making_arrow",
+  "name": "Arrow Crafting",
+  "kind": "passive",
+  "icon": "ac_makingarrow",
+  "maxLevel": 2,
+  "desc": [
+   "+1 proyectil en todas tus habilidades de disparo."
+  ]
+ },
+ {
+  "id": "increase_agi",
+  "name": "Increase AGI",
+  "kind": "passive",
+  "icon": "al_incagi",
+  "maxLevel": 5,
+  "desc": [
+   "+8% velocidad y +4 de Celeridad."
+  ]
+ },
+ {
+  "id": "angelus",
+  "name": "Angelus",
+  "kind": "passive",
+  "icon": "al_angelus",
+  "maxLevel": 5,
+  "desc": [
+   "+2 de armadura."
+  ]
+ },
+ {
+  "id": "divine_protection",
+  "name": "Divine Protection",
+  "kind": "passive",
+  "icon": "al_dp",
+  "maxLevel": 5,
+  "desc": [
+   "-5% de daño recibido y +20 de HP máximo."
+  ]
+ },
+ {
+  "id": "demon_bane",
+  "name": "Demon Bane",
+  "kind": "passive",
+  "icon": "al_demonbane",
+  "maxLevel": 5,
+  "desc": [
+   "+12% de daño a jefes y no-muertos."
+  ]
+ },
+ {
+  "id": "double_attack",
+  "name": "Double Attack",
+  "kind": "passive",
+  "icon": "tf_double",
+  "maxLevel": 5,
+  "desc": [
+   "+5% de doble casteo."
+  ]
+ },
+ {
+  "id": "improve_dodge",
+  "name": "Improve Dodge",
+  "kind": "passive",
+  "icon": "tf_miss",
+  "maxLevel": 5,
+  "desc": [
+   "+4% de Flee y +3% de velocidad."
+  ]
+ },
+ {
+  "id": "steal",
+  "name": "Steal",
+  "kind": "passive",
+  "icon": "tf_steal",
+  "maxLevel": 5,
+  "desc": [
+   "+6% de probabilidad de que un monstruo suelte EXP extra."
+  ]
+ },
+ {
+  "id": "overcharge",
+  "name": "Overcharge",
+  "kind": "passive",
+  "icon": "mc_overcharge",
+  "maxLevel": 5,
+  "desc": [
+   "+8% de EXP."
+  ]
+ },
+ {
+  "id": "discount",
+  "name": "Discount",
+  "kind": "passive",
+  "icon": "mc_discount",
+  "maxLevel": 5,
+  "desc": [
+   "+25% curación de la carne y +30% de carne."
+  ]
+ },
+ {
+  "id": "pushcart",
+  "name": "Pushcart",
+  "kind": "passive",
+  "icon": "mc_pushcart",
+  "maxLevel": 5,
+  "desc": [
+   "+5% de daño y +15 de HP máximo."
+  ]
+ },
+ {
+  "id": "peaceful_break",
+  "name": "Peaceful Break",
+  "kind": "passive",
+  "icon": "tk_hptime",
+  "maxLevel": 5,
+  "desc": [
+   "+2 HP por segundo mientras estás quieto."
+  ]
+ },
+ {
+  "id": "kihop",
+  "name": "Kihop",
+  "kind": "passive",
+  "icon": "tk_power",
+  "maxLevel": 5,
+  "desc": [
+   "+6% de daño."
+  ]
+ },
+ {
+  "id": "mild_wind",
+  "name": "Mild Wind",
+  "kind": "passive",
+  "icon": "tk_sevenwind",
+  "maxLevel": 5,
+  "desc": [
+   "+7% de área y +2% de crítico."
+  ]
+ },
+ {
+  "id": "dagger_throwing",
+  "name": "Dagger Throwing Practice",
+  "kind": "passive",
+  "icon": "nj_tobidougu",
+  "maxLevel": 5,
+  "desc": [
+   "+8% de daño y +6% velocidad de proyectiles."
+  ]
+ },
+ {
+  "id": "cicada",
+  "name": "Cicada Skin Shed",
+  "kind": "passive",
+  "icon": "nj_utsusemi",
+  "maxLevel": 5,
+  "desc": [
+   "+5% de Flee."
+  ]
+ },
+ {
+  "id": "ninja_soul",
+  "name": "Soul",
+  "kind": "passive",
+  "icon": "nj_nen",
+  "maxLevel": 5,
+  "desc": [
+   "+10% de daño, -5 HP máximo."
+  ]
+ },
+ {
+  "id": "single_action",
+  "name": "Single Action",
+  "kind": "passive",
+  "icon": "gs_singleaction",
+  "maxLevel": 5,
+  "desc": [
+   "+6% de daño y +3% de crítico."
+  ]
+ },
+ {
+  "id": "snake_eye",
+  "name": "Snake Eye",
+  "kind": "passive",
+  "icon": "gs_snakeeye",
+  "maxLevel": 5,
+  "desc": [
+   "+10% velocidad de proyectiles y +6% de área."
+  ]
+ },
+ {
+  "id": "chain_action",
+  "name": "Chain Action",
+  "kind": "passive",
+  "icon": "gs_chainaction",
+  "maxLevel": 5,
+  "desc": [
+   "+5% de doble casteo."
+  ]
+ },
+ {
+  "id": "madness_canceller",
+  "name": "Madness Canceller",
+  "kind": "passive",
+  "icon": "gs_madnesscancel",
+  "maxLevel": 5,
+  "desc": [
+   "+6 de Celeridad."
+  ]
+ }
+]

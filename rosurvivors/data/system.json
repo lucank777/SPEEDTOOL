@@ -1,0 +1,371 @@
+{
+ "stats": [
+  {
+   "id": "str",
+   "name": "STR",
+   "desc": "Fuerza: +3 ATK por punto en jobs cuerpo a cuerpo, +1 ATK en jobs a distancia."
+  },
+  {
+   "id": "agi",
+   "name": "AGI",
+   "desc": "Agilidad: +0,67 de Celeridad por punto (con 99, un 40% menos de enfriamiento en todas las skills), y +0,2% de Flee por punto (cuenta también la AGI del equipo)."
+  },
+  {
+   "id": "vit",
+   "name": "VIT",
+   "desc": "Vitalidad: +2% de HP máximo, +0,1 HP/s de regeneración y +2% de curación de pociones por punto."
+  },
+  {
+   "id": "int",
+   "name": "INT",
+   "desc": "Inteligencia: +3 MATK por punto (daño y curación de los jobs mágicos). Cada punto repartido da +2 % al veneno de las skills físicas."
+  },
+  {
+   "id": "dex",
+   "name": "DEX",
+   "desc": "Destreza: casteos más cortos (instantáneos a 100 DEX a un objetivo, 150 DEX zonales). +0,1% de doble casteo por punto; en jobs a distancia, además +3 ATK por punto."
+  },
+  {
+   "id": "luk",
+   "name": "LUK",
+   "desc": "Suerte: +0,3% de crítico, +0,1% de Flee y +0,05% de doble casteo por punto."
+  }
+ ],
+ "rarities": [
+  {
+   "name": "Común",
+   "nameF": "Común",
+   "cls": "r0",
+   "color": 15921906,
+   "mult": 1,
+   "baseMult": 1,
+   "weight": 55
+  },
+  {
+   "name": "Poco común",
+   "nameF": "Poco común",
+   "cls": "r1",
+   "color": 4054106,
+   "mult": 1.25,
+   "baseMult": 1.05,
+   "weight": 25
+  },
+  {
+   "name": "Raro",
+   "nameF": "Rara",
+   "cls": "r2",
+   "color": 3111935,
+   "mult": 1.5,
+   "baseMult": 1.1,
+   "weight": 13
+  },
+  {
+   "name": "Épico",
+   "nameF": "Épica",
+   "cls": "r3",
+   "color": 10502399,
+   "mult": 2,
+   "baseMult": 1.15,
+   "weight": 6.6
+  },
+  {
+   "name": "Legendario",
+   "nameF": "Legendaria",
+   "cls": "r4",
+   "color": 16751150,
+   "mult": 3,
+   "baseMult": 1.2,
+   "weight": 1.5
+  },
+  {
+   "name": "Relic",
+   "nameF": "Relic",
+   "cls": "r5",
+   "color": 14694735,
+   "mult": 3,
+   "baseMult": 1.2,
+   "weight": 0
+  }
+ ],
+ "jobSlots": [
+  {
+   "id": "head_top",
+   "name": "Cabeza (arriba)",
+   "gear": "head_top"
+  },
+  {
+   "id": "head_mid",
+   "name": "Cabeza (medio)",
+   "gear": "head_mid"
+  },
+  {
+   "id": "head_low",
+   "name": "Cabeza (abajo)",
+   "gear": "head_low"
+  },
+  {
+   "id": "armor",
+   "name": "Armadura",
+   "gear": "armor"
+  },
+  {
+   "id": "weapon",
+   "name": "Arma",
+   "gear": "weapon"
+  },
+  {
+   "id": "shield",
+   "name": "Escudo",
+   "gear": "shield"
+  },
+  {
+   "id": "garment",
+   "name": "Capa",
+   "gear": "garment"
+  },
+  {
+   "id": "shoes",
+   "name": "Calzado",
+   "gear": "shoes"
+  },
+  {
+   "id": "acc1",
+   "name": "Accesorio",
+   "gear": "acc"
+  },
+  {
+   "id": "acc2",
+   "name": "Accesorio",
+   "gear": "acc"
+  }
+ ],
+ "metaShop": [
+  {
+   "id": "reroll",
+   "name": "Reroll deck",
+   "icon": "reroll",
+   "desc": "Cambia las cartas de una subida de nivel o de un cofre por otras nuevas.",
+   "cost": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "reroll_card",
+   "name": "Reroll card",
+   "icon": "reroll_card",
+   "desc": "Vuelve a tirar una carta: la misma habilidad con otra mejora, o el mismo hueco del cofre con otra pieza.",
+   "cost": [
+    2,
+    3,
+    3,
+    4,
+    4,
+    5,
+    5,
+    6,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "banish",
+   "name": "Banish",
+   "icon": "banish",
+   "desc": "Saca una habilidad u objeto de los rolls para el resto de la partida; si ya lo tienes, deja de salir para mejorarlo.",
+   "cost": [
+    3,
+    4,
+    6,
+    8
+   ]
+  },
+  {
+   "id": "banish_up",
+   "name": "Banish card improvement",
+   "icon": "banish",
+   "desc": "En una carta de mejora de una skill, quita esa mejora (+área, +enfriamiento…): no vuelve a salir para esa skill en la partida y la carta cambia por otra mejora de la misma calidad. No vale en legendarias.",
+   "cost": [
+    4,
+    7
+   ]
+  },
+  {
+   "id": "focus",
+   "name": "Focus",
+   "icon": "focus",
+   "desc": "Una habilidad u objeto sale con prioridad en los rolls (×3) el resto de la partida.",
+   "cost": [
+    4,
+    7,
+    10
+   ]
+  }
+ ],
+ "difficulty": [
+  {
+   "key": "count",
+   "name": "Número de enemigos",
+   "min": 1,
+   "max": 3,
+   "soloMax": 3.5
+  },
+  {
+   "key": "damage",
+   "name": "Daño de los enemigos",
+   "min": 1,
+   "max": 1.5,
+   "soloMax": 1.75
+  },
+  {
+   "key": "hp",
+   "name": "Vida de los enemigos",
+   "min": 1,
+   "max": 2,
+   "soloMax": 2.5
+  },
+  {
+   "key": "speed",
+   "name": "Velocidad de los enemigos",
+   "min": 1,
+   "max": 1.5,
+   "soloMax": 1.75
+  },
+  {
+   "key": "events",
+   "name": "Número de eventos",
+   "min": 1,
+   "max": 2,
+   "soloMax": 2.5
+  }
+ ],
+ "mutators": [
+  {
+   "key": "bossUp",
+   "name": "Jefes más fuertes",
+   "desc": "Los jefes tienen más vida y daño, lanzan sus skills más seguido y tienen un ataque nuevo."
+  },
+  {
+   "key": "revenge",
+   "name": "Venganza",
+   "desc": "Al morir, un monstruo puede curar y dar fuerza a los de su alrededor."
+  },
+  {
+   "key": "totem",
+   "name": "Shamanistic Totem",
+   "desc": "Un tótem en algún punto del mapa da fuerza a todos los monstruos cada 10 s."
+  },
+  {
+   "key": "caster",
+   "name": "Shamanistic Caster",
+   "desc": "Un chamán en algún punto del mapa te lanza skills sin parar."
+  }
+ ],
+ "routeTypes": [
+  {
+   "id": "damage",
+   "group": "dmg",
+   "name": "Daño"
+  },
+  {
+   "id": "crit",
+   "group": "dmg",
+   "name": "Crítico"
+  },
+  {
+   "id": "critDmg",
+   "group": "dmg",
+   "name": "Daño crítico"
+  },
+  {
+   "id": "boss",
+   "group": "dmg",
+   "name": "Daño a jefes y élites"
+  },
+  {
+   "id": "dot",
+   "group": "dmg",
+   "name": "Daño en el tiempo"
+  },
+  {
+   "id": "haste",
+   "group": "pace",
+   "name": "Celeridad"
+  },
+  {
+   "id": "cast",
+   "group": "pace",
+   "name": "Rapidez de casteo"
+  },
+  {
+   "id": "double",
+   "group": "pace",
+   "name": "Doble casteo"
+  },
+  {
+   "id": "area",
+   "group": "reach",
+   "name": "Área"
+  },
+  {
+   "id": "reach",
+   "group": "reach",
+   "name": "Alcance cuerpo a cuerpo"
+  },
+  {
+   "id": "targets",
+   "group": "reach",
+   "name": "Objetivos"
+  },
+  {
+   "id": "proj",
+   "group": "reach",
+   "name": "Proyectiles"
+  },
+  {
+   "id": "repeat",
+   "group": "reach",
+   "name": "Pulsos"
+  },
+  {
+   "id": "pierce",
+   "group": "reach",
+   "name": "Penetración"
+  },
+  {
+   "id": "hp",
+   "group": "survive",
+   "name": "Vida máxima"
+  },
+  {
+   "id": "guard",
+   "group": "survive",
+   "name": "Aguante"
+  },
+  {
+   "id": "flee",
+   "group": "survive",
+   "name": "Esquiva"
+  },
+  {
+   "id": "regen",
+   "group": "survive",
+   "name": "Regeneración"
+  },
+  {
+   "id": "lifesteal",
+   "group": "survive",
+   "name": "Robo de vida"
+  },
+  {
+   "id": "speed",
+   "group": "survive",
+   "name": "Velocidad"
+  }
+ ]
+}

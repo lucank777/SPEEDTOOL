@@ -1,0 +1,162 @@
+{
+ "X": {
+  "field": "damageMult",
+  "op": "+",
+  "label": "et(\"dmg\",t"
+ },
+ "Ze": {
+  "field": "haste",
+  "op": "+",
+  "label": "et(\"cd\",t"
+ },
+ "va": {
+  "field": "speedMult",
+  "op": "+",
+  "label": "et(\"moveSpeed\",t"
+ },
+ "He": {
+  "field": "maxHp",
+  "op": "+",
+  "label": "`+${tm(t"
+ },
+ "ra": {
+  "field": "armor",
+  "op": "+",
+  "label": "`+${tm(t"
+ },
+ "na": {
+  "field": "damageReduction",
+  "op": "+",
+  "label": "t<0?`+${uo(-t"
+ },
+ "Me": {
+  "field": "critChance",
+  "op": "+",
+  "label": "`+${uo(t"
+ },
+ "AO": {
+  "field": "pierceChance",
+  "op": "+",
+  "label": "et(\"pierce\",t"
+ },
+ "Ca": {
+  "field": "critMult",
+  "op": "+",
+  "label": "`+${uo(t"
+ },
+ "ca": {
+  "field": "flee",
+  "op": "+",
+  "label": "`+${uo(t"
+ },
+ "Ga": {
+  "field": "areaMult",
+  "op": "+",
+  "label": "et(\"area\",t"
+ },
+ "Ad": {
+  "field": "reachMult",
+  "op": "+",
+  "label": "et(\"reach\",t"
+ },
+ "Mo": {
+  "field": "projSpeedMult",
+  "op": "+",
+  "label": "et(\"projSpeed\",t"
+ },
+ "Sn": {
+  "field": "expMult",
+  "op": "+",
+  "label": "`+${uo(t"
+ },
+ "sc": {
+  "field": "pickupRadius",
+  "op": "*",
+  "label": "`+${uo(t"
+ },
+ "it": {
+  "field": "regen",
+  "op": "+",
+  "label": "`+${tm(t"
+ },
+ "om": {
+  "field": "regenMoving",
+  "op": "+",
+  "label": "`+${tm(t"
+ },
+ "Dt": {
+  "field": "bossUndeadMult",
+  "op": "+",
+  "label": "`+${uo(t"
+ },
+ "ps": {
+  "field": "bossEliteMult",
+  "op": "+",
+  "label": "`+${uo(t"
+ },
+ "Lt": {
+  "field": "doubleChance",
+  "op": "+",
+  "label": "`+${uo(t"
+ },
+ "wn": {
+  "field": "zenyMult",
+  "op": "+",
+  "label": "`+${uo(t"
+ },
+ "bP": {
+  "field": "discovery",
+  "op": "+",
+  "label": "`+${uo(t"
+ },
+ "nn": {
+  "field": "stunChance",
+  "op": "+",
+  "label": "`+${uo(t"
+ },
+ "EO": {
+  "field": "lowHpBleed",
+  "op": "+",
+  "label": "`Con poca vida, tus golpes hacen sangrar un ${uo(t"
+ },
+ "kO": {
+  "field": "bleedLifesteal",
+  "op": "+",
+  "label": "`Te curas un ${uo(t"
+ },
+ "Cs": {
+  "field": "maxHpPct",
+  "op": "+",
+  "label": "`+${uo(t"
+ },
+ "nc": {
+  "field": "regenStill",
+  "op": "+",
+  "label": "`+${tm(t"
+ },
+ "yi": {
+  "field": "lowHpDamage",
+  "op": "+",
+  "label": "`+${uo(t"
+ },
+ "yP": {
+  "field": "dotDmg",
+  "op": "+",
+  "label": "`+${uo(t"
+ },
+ "Sl": {
+  "field": "potionMult",
+  "op": "+",
+  "label": "`+${uo(t"
+ },
+ "_P": {
+  "field": "extraProjectiles",
+  "op": "+",
+  "label": "et(\"count\",Math.round(t"
+ },
+ "an": {
+  "field": "castHaste",
+  "op": "+",
+  "label": "et(\"cast\",t"
+ }
+}

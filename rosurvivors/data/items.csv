@@ -1,0 +1,495 @@
+id,name,slot,tier,starter,stats,opts
+2254,Angel Wings,head_top,0,,{},"{""rare"": true}"
+2282,Halo,head_top,0,,{},"{""rare"": true}"
+5038,Deviruchi Hat,head_top,0,,{},"{""rare"": true}"
+2255,Evil Wings,head_top,0,,{},"{""rare"": true}"
+2274,Ghost Bandana,head_top,0,,{},"{""__ref"": ""undefined""}"
+5017,Bone Helm,head_top,1,,{},"{""__ref"": ""undefined""}"
+2299,Orc Helm,head_top,0,,{},"{""__ref"": ""undefined""}"
+2256,Majestic Goat,head_top,0,,{},"{""rare"": true}"
+5013,Lord Kaho's Horn,head_top,0,,{},"{""rare"": true}"
+5035,Poring Hat,head_top,0,,{},"{""__ref"": ""undefined""}"
+2252,Wizard Hat,head_top,0,,{},"{""__ref"": ""undefined""}"
+2251,Monk Hat,head_top,0,,{},"{""__ref"": ""undefined""}"
+2235,Crown,head_top,0,,{},"{""__ref"": ""undefined""}"
+2234,Tiara,head_top,0,,{},"{""__ref"": ""undefined""}"
+2246,Golden Gear,head_top,0,,{},"{""__ref"": ""undefined""}"
+2285,Apple of Archer,head_top,0,,{},"{""__ref"": ""undefined""}"
+2280,Sakkat,head_top,1,,{},"{""__ref"": ""undefined""}"
+5012,Ph.D Hat,head_top,0,,{},"{""__ref"": ""undefined""}"
+2214,Bunny Band,head_top,0,,{},"{""__ref"": ""undefined""}"
+2213,Kitty Band,head_top,0,,{},"{""__ref"": ""undefined""}"
+2287,Pirate Bandana,head_top,1,,{},"{""__ref"": ""undefined""}"
+2201,Sunglasses,head_mid,0,,{},"{""__ref"": ""undefined""}"
+2260,Mini Glasses,head_mid,0,,{},"{""__ref"": ""undefined""}"
+2286,Elven Ears,head_mid,0,,{},"{""__ref"": ""undefined""}"
+2291,Butterfly Mask,head_mid,0,,{},"{""__ref"": ""undefined""}"
+2296,Binoculars,head_mid,0,,{},"{""__ref"": ""undefined""}"
+2212,Eye Patch,head_mid,0,,{},"{""__ref"": ""undefined""}"
+2297,Goblin Mask,head_low,0,,{},"{""__ref"": ""undefined""}"
+2288,Mr. Scream,head_low,0,,{},"{""__ref"": ""undefined""}"
+2292,Welding Mask,head_low,0,,{},"{""__ref"": ""undefined""}"
+2311,Mink Coat,armor,1,,{},"{""rare"": true}"
+2320,Formal Suit,armor,1,,{},"{""__ref"": ""undefined""}"
+2353,Odin's Blessing,armor,1,,{},"{""rare"": true}"
+2321,Silk Robe,armor,1,,{},"{""__ref"": ""undefined""}"
+2335,Thief Clothes,armor,1,,{},"{""__ref"": ""undefined""}"
+2330,Tights,armor,1,,{},"{""__ref"": ""undefined""}"
+2314,Chain Mail,armor,1,,{},"{""__ref"": ""undefined""}"
+2316,Full Plate,armor,1,,{},"{""__ref"": ""undefined""}"
+2367,Sniping Suit,armor,1,,{},"{""rare"": true}"
+2307,Mantle,armor,1,,{},"{""__ref"": ""undefined""}"
+2503,Muffler,garment,1,,{},"{""__ref"": ""undefined""}"
+2505,Manteau,garment,1,,{},"{""__ref"": ""undefined""}"
+2511,Skeleton Manteau,garment,0,,{},"{""__ref"": ""undefined""}"
+2515,Eagle Wing,garment,1,,{},"{""rare"": true}"
+2507,Cape of Ancient Lord,garment,0,,{},"{""rare"": true}"
+2509,Manteau of Survival,garment,0,,{},"{""__ref"": ""undefined""}"
+2405,Boots,shoes,1,,{},"{""__ref"": ""undefined""}"
+2411,Greaves,shoes,1,,{},"{""__ref"": ""undefined""}"
+2418,Vidar's Boots,shoes,0,,{},"{""rare"": true}"
+2419,Goibne's Greaves,shoes,0,,{},"{""rare"": true}"
+2424,Tidal Shoes,shoes,1,,{},"{""__ref"": ""undefined""}"
+2103,Buckler,shield,1,,{},"{""__ref"": ""undefined""}"
+2107,Mirror Shield,shield,1,,{},"{""rare"": true}"
+2115,Valkyrie Shield,shield,1,,{},"{""rare"": true}"
+2124,Thorny Buckler,shield,1,,{},"{""__ref"": ""undefined""}"
+2114,Stone Buckler,shield,1,,{},"{""__ref"": ""undefined""}"
+2110,Holy Guard,shield,0,,{},"{""__ref"": ""undefined""}"
+2607,Clip,acc,1,,{},"{""__ref"": ""undefined""}"
+2608,Rosary,acc,0,,{},"{""__ref"": ""undefined""}"
+2605,Brooch,acc,0,,{},"{""__ref"": ""undefined""}"
+2616,Critical Ring,acc,0,,{},"{""__ref"": ""undefined""}"
+2615,Safety Ring,acc,0,,{},"{""__ref"": ""undefined""}"
+2614,Eye of Dullahan,acc,0,,{},"{""rare"": true}"
+2678,Ring of Flame Lord,acc,0,,{},"{""rare"": true}"
+2679,Ring of Resonance,acc,0,,{},"{""rare"": true}"
+2627,Belt,acc,1,,{},"{""__ref"": ""undefined""}"
+2619,Bow Thimble,acc,0,,{},"{""__ref"": ""undefined""}"
+2617,Celebrant's Mitten,acc,0,,{},"{""__ref"": ""undefined""}"
+2620,Rogue's Treasure,acc,0,,{},"{""__ref"": ""undefined""}"
+2603,Necklace,acc,0,,{},"{""__ref"": ""undefined""}"
+22847,Prontera Patrol Badge,acc,0,,{},"{""__ref"": ""undefined""}"
+1107,Blade,weapon,2,,{},"{""jobs"": [""swordsman""], ""wtype"": ""검""}"
+1126,Saber,weapon,2,,{},"{""jobs"": [""swordsman""], ""wtype"": ""검""}"
+1163,Claymore,weapon,1,,{},"{""jobs"": [""swordsman""], ""wtype"": ""양손검""}"
+1124,Orcish Sword,weapon,0,,{},"{""jobs"": [""swordsman""], ""rare"": true, ""wtype"": ""검""}"
+1133,Fire Brand,weapon,0,,{},"{""jobs"": [""swordsman""], ""rare"": true, ""wtype"": ""검""}"
+1131,Ice Falchion,weapon,0,,{},"{""jobs"": [""swordsman""], ""rare"": true, ""wtype"": ""검""}"
+1138,Mysteltainn,weapon,0,,{},"{""jobs"": [""swordsman""], ""rare"": true, ""wtype"": ""검""}"
+1466,Crescent Scythe,weapon,0,,{},"{""jobs"": [""swordsman""], ""rare"": true, ""wtype"": ""양손창""}"
+1408,Pike,weapon,2,,{},"{""jobs"": [""swordsman""], ""wtype"": ""창""}"
+1604,Wand,weapon,2,,{},"{""jobs"": {""__ref"": ""g1""}, ""wtype"": ""롯드""}"
+1610,Arc Wand,weapon,1,,{},"{""jobs"": {""__ref"": ""g1""}, ""wtype"": ""롯드""}"
+1613,Mighty Staff,weapon,0,,{},"{""jobs"": {""__ref"": ""g1""}, ""rare"": true, ""wtype"": ""롯드""}"
+1704,Composite Bow,weapon,2,,{},"{""jobs"": {""__ref"": ""zf""}, ""wtype"": ""활""}"
+1718,Hunter Bow,weapon,1,,{},"{""jobs"": {""__ref"": ""zf""}, ""wtype"": ""활""}"
+1722,Ballista,weapon,0,,{},"{""jobs"": {""__ref"": ""zf""}, ""rare"": true, ""wtype"": ""활""}"
+1734,Orc Archer Bow,weapon,0,,{},"{""jobs"": {""__ref"": ""zf""}, ""rare"": true, ""wtype"": ""활""}"
+1504,Mace,weapon,2,,{},"{""jobs"": {""__ref"": ""Rf""}, ""wtype"": ""클럽""}"
+1513,Morning Star,weapon,1,,{},"{""jobs"": {""__ref"": ""Rf""}, ""wtype"": ""클럽""}"
+1519,Chain,weapon,2,,{},"{""jobs"": {""__ref"": ""Rf""}, ""wtype"": ""클럽""}"
+1528,Grand Cross,weapon,0,,{},"{""jobs"": {""__ref"": ""Rf""}, ""rare"": true, ""wtype"": ""클럽""}"
+1207,Main Gauche,weapon,2,,{},"{""jobs"": [""archer"", ""mage"", ""merchant"", ""ninja"", ""swordsman"", ""thief""], ""wtype"": ""단검""}"
+1216,Stiletto,weapon,2,,{},"{""jobs"": [""archer"", ""mage"", ""merchant"", ""ninja"", ""swordsman"", ""thief""], ""wtype"": ""단검""}"
+1219,Gladius,weapon,2,,{},"{""jobs"": [""archer"", ""mage"", ""merchant"", ""ninja"", ""swordsman"", ""thief""], ""wtype"": ""단검""}"
+1222,Damascus,weapon,1,,{},"{""jobs"": {""__ref"": ""MP""}, ""rare"": true, ""wtype"": ""단검""}"
+1228,Combat Knife,weapon,0,,{},"{""jobs"": {""__ref"": ""MP""}, ""wtype"": ""단검""}"
+1250,Jur,weapon,2,,{},"{""jobs"": [""thief""], ""wtype"": ""단검""}"
+1253,Katar,weapon,2,,{},"{""jobs"": [""thief""], ""wtype"": ""단검""}"
+1261,Infiltrator,weapon,0,,{},"{""jobs"": [""thief""], ""rare"": true, ""wtype"": ""단검""}"
+1265,Bloody Roar,weapon,0,,{},"{""jobs"": [""thief""], ""rare"": true, ""wtype"": ""단검""}"
+1351,Battle Axe,weapon,2,,{},"{""jobs"": {""__ref"": ""qf""}, ""wtype"": ""양손도끼""}"
+1304,Orcish Axe,weapon,0,,{},"{""jobs"": {""__ref"": ""qf""}, ""rare"": true, ""wtype"": ""도끼""}"
+1370,Doom Slayer,weapon,0,,{},"{""jobs"": {""__ref"": ""qf""}, ""rare"": true, ""wtype"": ""양손도끼""}"
+1377,Hurricane Fury,weapon,1,,{},"{""jobs"": {""__ref"": ""qf""}, ""wtype"": ""양손도끼""}"
+1801,Waghnak,weapon,2,,{},"{""jobs"": [""taekwon""]}"
+13301,Huuma Giant Wheel Shuriken,weapon,2,,{},"{""jobs"": [""ninja""], ""wtype"": ""수리검""}"
+13303,Huuma Blaze Shuriken,weapon,0,,{},"{""jobs"": [""ninja""], ""rare"": true, ""wtype"": ""수리검""}"
+13001,Dragon Killer,weapon,0,,{},"{""jobs"": [""ninja""], ""rare"": true, ""wtype"": ""단검""}"
+13104,Garrison,weapon,1,,{},"{""jobs"": [""gunslinger""], ""wtype"": ""권총""}"
+13151,Cyclone,weapon,1,,{},"{""jobs"": [""gunslinger""], ""wtype"": ""라이플""}"
+13156,Gate Keeper,weapon,0,,{},"{""jobs"": [""gunslinger""], ""rare"": true, ""wtype"": ""샷건""}"
+13160,Destroyer,weapon,0,,{},"{""jobs"": [""gunslinger""], ""rare"": true, ""wtype"": ""샷건""}"
+1252,Katar,weapon,3,,{},"{""jobs"": [""assassin""], ""wtype"": ""카타르""}"
+1254,Jamadhar,weapon,2,,{},"{""jobs"": [""assassin""], ""wtype"": ""카타르""}"
+1256,Katar of Cold Icicle,weapon,1,,{},"{""jobs"": [""assassin""], ""wtype"": ""카타르""}"
+1258,Katar of Raging Blaze,weapon,1,,{},"{""jobs"": [""assassin""], ""wtype"": ""카타르""}"
+1262,Loki's Nail,weapon,0,,{},"{""jobs"": [""assassin""], ""rare"": true, ""wtype"": ""카타르""}"
+1803,Knuckle Dusters,weapon,2,,{},"{""jobs"": [""monk""], ""wtype"": ""너클""}"
+1805,Studded Knuckles,weapon,2,,{},"{""jobs"": [""monk""], ""wtype"": ""너클""}"
+1809,Claw,weapon,1,,{},"{""jobs"": [""monk""], ""wtype"": ""너클""}"
+1812,Finger,weapon,0,,{},"{""jobs"": [""monk""], ""rare"": true, ""wtype"": ""너클""}"
+1813,Kaiser Knuckle,weapon,0,,{},"{""jobs"": [""monk""], ""rare"": true, ""wtype"": ""너클""}"
+1550,Book,weapon,3,,{},"{""jobs"": [""sage"", ""priest""], ""wtype"": ""책""}"
+1553,Book of Billows,weapon,2,,{},"{""jobs"": [""sage"", ""priest""], ""wtype"": ""책""}"
+1555,Book of Blazing Sun,weapon,2,,{},"{""jobs"": [""sage"", ""priest""], ""wtype"": ""책""}"
+1557,Book of Apocalypse,weapon,0,,{},"{""jobs"": [""sage"", ""priest""], ""rare"": true, ""wtype"": ""책""}"
+1558,Girl's Diary,weapon,0,,{},"{""jobs"": [""sage"", ""priest""], ""rare"": true, ""wtype"": ""책""}"
+1901,Violin,weapon,3,,{},"{""jobs"": [""bard""], ""wtype"": ""악기"", ""gender"": ""m""}"
+1905,Lute,weapon,2,,{},"{""jobs"": [""bard""], ""wtype"": ""악기"", ""gender"": ""m""}"
+1909,Harp,weapon,1,,{},"{""jobs"": [""bard""], ""wtype"": ""악기"", ""gender"": ""m""}"
+1913,Electric Guitar,weapon,0,,{},"{""jobs"": [""bard""], ""rare"": true, ""wtype"": ""악기"", ""gender"": ""m""}"
+1950,Rope,weapon,3,,{},"{""jobs"": [""bard""], ""wtype"": ""채찍"", ""gender"": ""f""}"
+1954,Wire Whip,weapon,2,,{},"{""jobs"": [""bard""], ""wtype"": ""채찍"", ""gender"": ""f""}"
+1958,Tail Whip,weapon,1,,{},"{""jobs"": [""bard""], ""wtype"": ""채찍"", ""gender"": ""f""}"
+1964,Chemeti Whip,weapon,0,,{},"{""jobs"": [""bard""], ""rare"": true, ""wtype"": ""채찍"", ""gender"": ""f""}"
+13420,Red Lotus Sword,weapon,,,"{""atk"": 160, ""matk"": 0, ""def"": 0, ""wlv"": 4, ""elv"": 70}","{""jobs"": [""merchant"", ""swordsman"", ""thief""], ""wtype"": ""검""}"
+1166,Dragon Slayer,weapon,,,"{""atk"": 150, ""matk"": 0, ""def"": 0, ""wlv"": 4, ""elv"": 48}","{""jobs"": [""swordsman""], ""wtype"": ""양손검""}"
+13030,Dragon Killer,weapon,,,"{""atk"": 110, ""matk"": 0, ""def"": 0, ""wlv"": 4, ""elv"": 60}","{""jobs"": {""__ref"": ""jO""}, ""wtype"": ""단검""}"
+1724,Dragon Wing,weapon,,,"{""atk"": 100, ""matk"": 0, ""def"": 0, ""wlv"": 4, ""elv"": 60}","{""jobs"": [""archer"", ""thief""], ""wtype"": ""활""}"
+2322,Silk Robe,armor,,,"{""atk"": 0, ""matk"": 0, ""def"": 3}","{""__ref"": ""undefined""}"
+2399,Dragon Vest,armor,,,"{""atk"": 0, ""matk"": 0, ""def"": 4}","{""__ref"": ""undefined""}"
+2526,Coat of Dragon Scale,garment,,,"{""atk"": 0, ""matk"": 0, ""def"": 3}","{""__ref"": ""undefined""}"
+2527,Dragon Breath,garment,,,"{""atk"": 0, ""matk"": 0, ""def"": 3}","{""__ref"": ""undefined""}"
+2553,Dragon Manteau,garment,,,"{""atk"": 0, ""matk"": 0, ""def"": 3}","{""__ref"": ""undefined""}"
+2700,Red Silk Seal,acc,,,"{""atk"": 0, ""matk"": 0, ""def"": 0}","{""__ref"": ""undefined""}"
+2708,Chinese Handicraft,acc,,,"{""atk"": 0, ""matk"": 0, ""def"": 0}","{""__ref"": ""undefined""}"
+2666,Lantern of Hope,acc,,,"{""atk"": 0, ""matk"": 0, ""def"": 0}","{""__ref"": ""undefined""}"
+2986,Snake Ring,acc,,,"{""atk"": 0, ""matk"": 0, ""def"": 1}","{""__ref"": ""undefined""}"
+28560,Yin Yang Talisman,acc,,,"{""atk"": 0, ""matk"": 0, ""def"": 0}","{""__ref"": ""undefined""}"
+18713,Monkey Fur Hat,head_top,,,"{""atk"": 0, ""matk"": 0, ""def"": 4}","{""__ref"": ""undefined""}"
+18753,Rice Dumpling Hat,head_top,,,"{""atk"": 0, ""matk"": 0, ""def"": 4}","{""__ref"": ""undefined""}"
+18893,Dragon Claw Helm,head_top,,,"{""atk"": 0, ""matk"": 0, ""def"": 4}","{""__ref"": ""undefined""}"
+18725,Rabbit Knit Hat,head_top,,,"{""atk"": 0, ""matk"": 0, ""def"": 5}","{""__ref"": ""undefined""}"
+18677,Cherry Twig in Mouth,head_low,,,"{""atk"": 0, ""matk"": 0, ""def"": 0}","{""__ref"": ""undefined""}"
+1101,Sword,weapon,,True,{},"{""jobs"": [""swordsman""], ""wtype"": ""검""}"
+1601,Rod,weapon,,True,{},"{""jobs"": [""mage"", ""acolyte""], ""wtype"": ""롯드""}"
+1701,Bow,weapon,,True,{},"{""jobs"": [""archer""], ""wtype"": ""활""}"
+1501,Club,weapon,,True,{},"{""jobs"": [""acolyte"", ""merchant""], ""wtype"": ""클럽""}"
+1201,Knife,weapon,,True,{},"{""jobs"": [""thief"", ""ninja""], ""wtype"": ""단검""}"
+1301,Axe,weapon,,True,{},"{""jobs"": [""merchant""], ""wtype"": ""도끼""}"
+13101,Six Shooter,weapon,,True,{},"{""jobs"": [""gunslinger""], ""wtype"": ""권총""}"
+2101,Guard,shield,,True,{},"{""__ref"": ""undefined""}"
+2301,Cotton Shirt,armor,,True,{},"{""__ref"": ""undefined""}"
+501,Red Potion,,,,{},{}
+502,Orange Potion,,,,{},{}
+503,Yellow Potion,,,,{},{}
+504,White Potion,,,,{},{}
+505,Blue Potion,,,,{},{}
+506,Green Potion,,,,{},{}
+522,Mastela Fruit,,,,{},{}
+525,Panacea,,,,{},{}
+526,Royal Jelly,,,,{},{}
+545,Red Slim Potion,,,,{},{}
+546,Yellow Slim Potion,,,,{},{}
+547,White Slim Potion,,,,{},{}
+554,Mochi,,,,{},{}
+607,Yggdrasil Berry,,,,{},{}
+645,Concentration Potion,,,,{},{}
+656,Awakening Potion,,,,{},{}
+657,Berserk Potion,,,,{},{}
+686,Level 3 Earth Spike Scroll,,,,{},{}
+715,Yellow Gemstone,,,,{},{}
+717,Blue Gemstone,,,,{},{}
+944,Horseshoe,,,,{},{}
+984,Oridecon,,,,{},{}
+985,Elunium,,,,{},{}
+1010,Phracon,,,,{},{}
+1011,Emveretarcon,,,,{},{}
+1104,Falchion,,,,{},{}
+1105,Falchion,,,,{},{}
+1108,Blade,,,,{},{}
+1110,Rapier,,,,{},{}
+1117,Katana,,,,{},{}
+1118,Katana,,,,{},{}
+1125,Ring Pommel Saber,,,,{},{}
+1127,Saber,,,,{},{}
+1128,Haedong Gum,,,,{},{}
+1135,Cutlus,,,,{},{}
+1152,Slayer,,,,{},{}
+1158,Two-Handed Sword,,,,{},{}
+1189,Krasnaya,,,,{},{}
+1202,Knife,,,,{},{}
+1208,Main Gauche,,,,{},{}
+1209,Main Gauche,,,,{},{}
+1210,Dirk,,,,{},{}
+1213,Dagger,,,,{},{}
+1214,Dagger,,,,{},{}
+1217,Stiletto,,,,{},{}
+1218,Stiletto,,,,{},{}
+1220,Gladius,,,,{},{}
+1221,Gladius,,,,{},{}
+1234,Moonlight Sword,,,,{},{}
+1277,Katar of Raging Blaze,,,,{},{}
+1302,Axe,,,,{},{}
+1309,Orcish Axe,,,,{},{}
+1352,Battle Axe,,,,{},{}
+1355,Hammer,,,,{},{}
+1401,Javelin,,,,{},{}
+1402,Javelin,,,,{},{}
+1405,Spear,,,,{},{}
+1407,Pike,,,,{},{}
+1409,Pike,,,,{},{}
+1413,Gungnir,,,,{},{}
+1416,Tjungkuletti,,,,{},{}
+1452,Guisarme,,,,{},{}
+1460,Trident,,,,{},{}
+1461,Trident,,,,{},{}
+1477,Spectral Spear,,,,{},{}
+1479,Spectral Spear,,,,{},{}
+1502,Club,,,,{},{}
+1505,Mace,,,,{},{}
+1506,Mace,,,,{},{}
+1508,Smasher,,,,{},{}
+1511,Flail,,,,{},{}
+1517,Sword Mace,,,,{},{}
+1518,Sword Mace,,,,{},{}
+1524,Golden Mace,,,,{},{}
+1525,Long Mace,,,,{},{}
+1530,Mjolnir,,,,{},{}
+1602,Rod,,,,{},{}
+1607,Staff,,,,{},{}
+1612,Arc Wand,,,,{},{}
+1648,Staff of Bordeaux,,,,{},{}
+1663,Staff of Bordeaux,,,,{},{}
+1702,Bow,,,,{},{}
+1707,Great Bow,,,,{},{}
+1708,Great Bow,,,,{},{}
+1710,Cross Bow,,,,{},{}
+1711,Cross Bow,,,,{},{}
+1806,Studded Knuckles,,,,{},{}
+2102,Guard,,,,{},{}
+2104,Buckler,,,,{},{}
+2108,Mirror Shield,,,,{},{}
+2116,Angelic Guard,,,,{},{}
+2203,Glasses,,,,{},{}
+2205,Diver Goggles,,,,{},{}
+2206,Wedding Veil,,,,{},{}
+2207,Fancy Flower,,,,{},{}
+2208,Ribbon,,,,{},{}
+2209,Ribbon,,,,{},{}
+2210,Hairband,,,,{},{}
+2211,Bandana,,,,{},{}
+2220,Hat,,,,{},{}
+2221,Hat,,,,{},{}
+2226,Cap,,,,{},{}
+2227,Cap,,,,{},{}
+2244,Big Ribbon,,,,{},{}
+2245,Sweet Gent,,,,{},{}
+2247,Romantic Gent,,,,{},{}
+2248,Western Grace,,,,{},{}
+2250,Cute Ribbon,,,,{},{}
+2253,Sunflower,,,,{},{}
+2257,Unicorn Horn,,,,{},{}
+2262,Clown Nose,,,,{},{}
+2263,Zorro Mask,,,,{},{}
+2264,Munak Hat,,,,{},{}
+2265,Gangster Mask,,,,{},{}
+2268,Pipe,,,,{},{}
+2270,Romantic Leaf,,,,{},{}
+2272,Stop Post,,,,{},{}
+2275,Red Bandana,,,,{},{}
+2276,Eagle Eyes,,,,{},{}
+2277,Nurse Cap,,,,{},{}
+2289,Poo Poo Hat,,,,{},{}
+2298,Green Feeler,,,,{},{}
+2302,Cotton Shirt,,,,{},{}
+2303,Jacket,,,,{},{}
+2304,Jacket,,,,{},{}
+2305,Adventurer's Suit,,,,{},{}
+2306,Adventurer's Suit,,,,{},{}
+2308,Mantle,,,,{},{}
+2310,Coat,,,,{},{}
+2323,Scapulare,,,,{},{}
+2324,Scapulare,,,,{},{}
+2328,Wooden Mail,,,,{},{}
+2329,Wooden Mail,,,,{},{}
+2333,Silver Robe,,,,{},{}
+2336,Thief Clothes,,,,{},{}
+2337,Ninja Suit,,,,{},{}
+2355,Angelic Protection,,,,{},{}
+2357,Valkyrie Armor,,,,{},{}
+2359,Ninja Suit,,,,{},{}
+2401,Sandals,,,,{},{}
+2402,Sandals,,,,{},{}
+2403,Shoes,,,,{},{}
+2404,Shoes,,,,{},{}
+2406,Boots,,,,{},{}
+2410,Sleipnir,,,,{},{}
+2420,Angel's Reincarnation,,,,{},{}
+2501,Hood,,,,{},{}
+2502,Hood,,,,{},{}
+2504,Muffler,,,,{},{}
+2506,Manteau,,,,{},{}
+2601,Ring,,,,{},{}
+2602,Earring,,,,{},{}
+2604,Glove,,,,{},{}
+2609,Skull Ring,,,,{},{}
+2610,Gold Ring,,,,{},{}
+2611,Silver Ring,,,,{},{}
+2612,Flower Ring,,,,{},{}
+2623,Necklace,,,,{},{}
+2625,Brooch,,,,{},{}
+2626,Rosary,,,,{},{}
+2629,Megingjord,,,,{},{}
+2630,Brisingamen,,,,{},{}
+2715,Skull Ring,,,,{},{}
+5008,Puppy Love,,,,{},{}
+5010,Indian Fillet,,,,{},{}
+5019,Corsair,,,,{},{}
+5046,Bongun Hat,,,,{},{}
+5062,Straw Hat,,,,{},{}
+5064,Smokie Leaf,,,,{},{}
+5087,Poker Face,,,,{},{}
+5088,Surprised Mask,,,,{},{}
+5089,Annoyed Mask,,,,{},{}
+5090,Goblin Leader Mask,,,,{},{}
+5092,Coif,,,,{},{}
+5098,Tiger Mask,,,,{},{}
+5113,Angry Snarl,,,,{},{}
+5126,Morpheus's Bandana,,,,{},{}
+5132,Angelring Hat,,,,{},{}
+5149,Silver Tiara,,,,{},{}
+5167,Munak Hat,,,,{},{}
+5177,Mythical Lion Mask,,,,{},{}
+5213,Black Bunny Band,,,,{},{}
+5214,Moonlight Flower Hat,,,,{},{}
+5252,Drooping Ninetail,,,,{},{}
+5254,Devilring Hat,,,,{},{}
+5255,Triple Poring Hat,,,,{},{}
+5285,Vane Hairpin,,,,{},{}
+5312,Ayothaya King's Hat,,,,{},{}
+5360,Wickebine's Black Cat Ears,,,,{},{}
+5364,Evil Snake Lord Hat,,,,{},{}
+5366,King's Hat,,,,{},{}
+5367,Yao Jun Hat,,,,{},{}
+5370,Orchid Hairband,,,,{},{}
+5380,Fish Head Hat,,,,{},{}
+5411,White Snake Hat,,,,{},{}
+5451,Gold Dragon Helm,,,,{},{}
+5452,Silver Dragon Helm,,,,{},{}
+5453,Copper Dragon Helm,,,,{},{}
+5464,Bacsojin Doll Hat,,,,{},{}
+5473,Crab Nipper Hat,,,,{},{}
+5498,Wandering Wolf King Helmet,,,,{},{}
+5504,RO 5th Wedding Anniversary,,,,{},{}
+5508,Shark Hat,,,,{},{}
+5527,Lunatic Hat,,,,{},{}
+5528,Frog Prince Hat,,,,{},{}
+5531,Baby Dragon Hat,,,,{},{}
+5554,Octopus Hat,,,,{},{}
+5678,Musical Note Headband,,,,{},{}
+5867,Sleeping Cat,,,,{},{}
+5870,Bunny Egg Shell,,,,{},{}
+5911,Costume Imperial Feather,,,,{},{}
+6481,Sacred Rock Shard,,,,{},{}
+6599,Spirit of Hugin,,,,{},{}
+6600,Spirit of Munin,,,,{},{}
+7019,Loki's Whispers,,,,{},{}
+7058,Gleipnir,,,,{},{}
+7164,Solid Peach,,,,{},{}
+7308,Witch's Tonic,,,,{},{}
+7433,Blank Scroll,,,,{},{}
+7555,Green Incense,,,,{},{}
+7619,Enriched Elunium,,,,{},{}
+7620,Enriched Oridecon,,,,{},{}
+9001,Poring Egg,,,,{},{}
+9002,Drops Egg,,,,{},{}
+9003,Poporing Egg,,,,{},{}
+9004,Lunatic Egg,,,,{},{}
+9005,Picky Egg,,,,{},{}
+9009,Savage Bebe Egg,,,,{},{}
+9010,Baby Desert Wolf Egg,,,,{},{}
+9011,Rocker Egg,,,,{},{}
+9012,Spore Egg,,,,{},{}
+9013,Poison Spore Egg,,,,{},{}
+9015,Smokie Egg,,,,{},{}
+9018,Munak Egg,,,,{},{}
+9019,Dokkaebi Egg,,,,{},{}
+9020,Sohee Egg,,,,{},{}
+9022,Green Petite Egg,,,,{},{}
+9025,Bongun Egg,,,,{},{}
+9045,Whisper Egg,,,,{},{}
+9046,Goblin Leader Egg,,,,{},{}
+9069,Mastering Egg,,,,{},{}
+9088,Angelring Egg,,,,{},{}
+9093,Hyegun Egg,,,,{},{}
+9095,Nine Tails Egg,,,,{},{}
+9096,Cat O Nine Tails Egg,,,,{},{}
+9103,Willow Egg,,,,{},{}
+9112,Moonlight Flower Egg,,,,{},{}
+9138,Familiar Egg,,,,{},{}
+9148,Dark Lord Egg,,,,{},{}
+10003,Transparent Head Protector,,,,{},{}
+10005,Wig,,,,{},{}
+10007,Silk Ribbon,,,,{},{}
+10008,Punisher,,,,{},{}
+10011,Stellar Hairpin,,,,{},{}
+10012,Tiny Egg Shell,,,,{},{}
+10013,Backpack,,,,{},{}
+10014,Rocker Glasses,,,,{},{}
+10015,Green Lace,,,,{},{}
+10016,Golden Bell,,,,{},{}
+10017,Bark Shorts,,,,{},{}
+10019,Red Scarf,,,,{},{}
+10020,Grave Keeper's Sword,,,,{},{}
+10023,Green Jewel Bag,,,,{},{}
+10027,Pet Soul Ring,,,,{},{}
+10028,Beautiful Badges,,,,{},{}
+10031,Ring of Death,,,,{},{}
+10040,Red Collar Bell,,,,{},{}
+11723,Piece of Green Crystal,,,,{},{}
+12016,Speed Potion,,,,{},{}
+12114,Fire Elemental Converter,,,,{},{}
+12202,Steamed Tongue,,,,{},{}
+12203,Steamed Desert Scorpions,,,,{},{}
+12204,Dragon Breath Cocktail,,,,{},{}
+12205,Hwergelmir's Tonic,,,,{},{}
+12206,Cooked Nine Tail's Tails,,,,{},{}
+12207,Stew of Immortality,,,,{},{}
+12215,Level 10 Blessing Scroll,,,,{},{}
+12216,Level 10 Increase Agility Scroll,,,,{},{}
+12219,Level 10 Wind Walk Scroll,,,,{},{}
+12220,Level 5 Adrenaline Rush Scroll,,,,{},{}
+12259,Miracle Tonic,,,,{},{}
+12279,Undead Elemental Scroll,,,,{},{}
+12299,Mega Resist Potion,,,,{},{}
+12303,Blessing of Water,,,,{},{}
+12315,Goddess of Blessing,,,,{},{}
+13006,Khukri,,,,{},{}
+13007,Jitte,,,,{},{}
+13011,Asura,,,,{},{}
+13046,Krieg,,,,{},{}
+13150,Branch,,,,{},{}
+13152,Cyclone,,,,{},{}
+13435,Fire Brand,,,,{},{}
+18555,Dragon General Helm,,,,{},{}
+18655,Dragonfly Monocle,,,,{},{}
+18691,Ascension Black Dragon,,,,{},{}
+18703,Stem in Mouth,,,,{},{}
+18707,Maneater Flower Hat,,,,{},{}
+18718,Rose Hairband,,,,{},{}
+19023,Queen Scaraba Crown,,,,{},{}
+19040,Bamboo Leaf Hat,,,,{},{}
+19103,Ancient King's Crown,,,,{},{}
+19465,Yellow Cherry Blossom Hat,,,,{},{}
+19998,Costume Dragon Turtle Hat,,,,{},{}
+19999,Mouse Hat,,,,{},{}
+20033,Costume Monk Crown,,,,{},{}
+20081,Costume Metal Dragon Helm,,,,{},{}
+20110,Costume Coiledup Snake Hat,,,,{},{}
+20450,Costume Gram Peony,,,,{},{}
+20490,Costume Full Blossom Sakura Hairpin (Blue),,,,{},{}
+20813,Manteau of Survival,,,,{},{}
+22682,Red Crystal Fragment,,,,{},{}
+25759,Green Dragon Orb,,,,{},{}
+25761,Red Dragon Orb,,,,{},{}
+25764,Silver Dragon Orb,,,,{},{}
+31123,Ghostring Tall Hat,,,,{},{}
+31766,Costume Peony Hair Ornament,,,,{},{}
+31798,Costume Baby Panda,,,,{},{}
+31799,Costume Pretty White Bear Ears,,,,{},{}
+31865,Costume Signon Princess Wave (Purple),,,,{},{}
+49001,Blood Savage Helm,,,,{},{}
+49002,Blood Savage Eyepatch,,,,{},{}
+49003,Blood Savage Scarf,,,,{},{}
+400374,Crown of Good and Evil(Dragon Knight),,,,{},{}
+400633,Costume Chic Peony,,,,{},{}
+400725,Ghost Ship Captain's Hat,,,,{},{}
+400745,Costume Dragon Warrior Hat,,,,{},{}
+400919,Costume Petal Hood,,,,{},{}
+400965,Costume Holy Veil,,,,{},{}
+410212,Costume Little Abyss Dragon,,,,{},{}
+410229,Costume Snake God's Crystal,,,,{},{}
+420225,Octopus Leg In Mouth,,,,{},{}
